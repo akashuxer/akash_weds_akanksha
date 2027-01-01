@@ -406,7 +406,7 @@ section{position:relative}
     <p>Respected Boss,</p><p>I need leave from <b>8 to 11 March</b>. Akash is getting married in Amritsar, and the baraat cannot dance without me.</p><p>I will come back happy, and two kilos heavier.</p><p class="sig">Yours, already packing</p><span class="mohar" aria-label="Leave approved">Approved<small>Chutti manzoor hai</small></span></div>
   <div class="pack"><svg viewBox="0 40 620 350" role="img" aria-label="A burgundy travel trunk with festive clothes peeking out"><image href="bag.webp" width="620" height="420"/><g text-anchor="middle" fill="#7a1428"><text x="310" y="303" font-family="'Imperial Script',cursive" font-size="35">Akash ki shaadi</text><text x="310" y="331" font-family="Marcellus,serif" font-size="17" letter-spacing="3">TO AMRITSAR</text></g></svg>
     <ul><li>Something yellow for Haldi</li><li>Shoes that can survive the baraat</li><li>A very empty stomach</li><li>Space for juttis and papad</li></ul></div></div>
-  <a class="bhejo" target="_blank" rel="noopener">Send this to your boss</a></section>
+  <a class="bhejo">Send this to your boss</a></section>
 
 <section id="end">
   <svg class="coach" viewBox="728 76 614 372" role="img" aria-label="Akash and Akanksha look at each other from two windows of the Baraat Express. Two more windows say: your seat"><g class="cw"></g><image href="train.webp" width="2200" height="470"/>
@@ -459,7 +459,7 @@ function reply() {
   const text = (yes ? `Namaste! Invitation accepted, with joy.\nFamily: ${name}\nWe will join: ${days.length === DAYS.length || !days.length ? 'all the celebrations' : days.join(', ')}\nSee you in Amritsar!` : `Namaste!\nFamily: ${name}\nWe can\u2019t make it to Akash & Akanksha's wedding, but our blessings are with you both.`);
   $$('#people .wa').forEach((a, i) => a.href = `https://wa.me/91${PEOPLE[i][1]}?text=${q(text)}`);
 }
-$('.bhejo').href = 'https://wa.me/?text=' + q("Respected Boss,\n\nI need leave from 8 to 11 March. Akash is getting married in Amritsar, and the baraat cannot dance without me.\n\nI will come back happy, and two kilos heavier.\n\nYours, already packing");
+$('.bhejo').href = 'mailto:?subject=' + q('Very urgent leave') + '&body=' + q("Respected Boss,\r\n\r\nI need leave from 8 to 11 March. Akash is getting married in Amritsar, and the baraat cannot dance without me.\r\n\r\nI will come back happy, and two kilos heavier.\r\n\r\nYours, already packing");
 $('#reply').addEventListener('input', reply); $('#reply').addEventListener('submit', e => e.preventDefault()); reply();
 $('.cw').innerHTML = [824, 900, 1170, 1246].map(x => `<image href="wheel.webp" x="${x - 30}" y="380" width="60" height="60"/>`).join('');
 
