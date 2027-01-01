@@ -19,9 +19,10 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The flower-decked Baraat Express arriving at Amritsar station, with the Golden Temple behind it">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" as="image" href="train.webp"><link rel="preload" as="image" href="temple.webp"><link rel="preload" as="image" href="door.webp"><link rel="preload" as="image" href="gate-m.webp" media="(max-aspect-ratio:9/16)"><link rel="preload" as="image" href="gate.webp" media="not all and (max-aspect-ratio:9/16)">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Noto+Sans+Devanagari:wght@700&family=Noto+Sans+Gurmukhi:wght@700&text=%20.02346%3AAIJMNRST%E0%A4%81%E0%A4%82%E0%A4%85%E0%A4%88%E0%A4%8A%E0%A4%9A%E0%A4%9C%E0%A4%A4%E0%A4%A6%E0%A4%A8%E0%A4%AE%E0%A4%B0%E0%A4%B2%E0%A4%B8%E0%A4%BE%E0%A5%80%E0%A5%81%E0%A5%83%E0%A5%87%E0%A5%8D%E0%A8%85%E0%A8%9C%E0%A8%A4%E0%A8%AE%E0%A8%B0%E0%A8%B8%E0%A8%BF%E0%A9%8D%E0%A9%B0&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Imperial+Script&family=Marcellus&family=Tiro+Devanagari+Sanskrit&family=Tiro+Gurmukhi&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="image" href="temple.webp" fetchpriority="high"><link rel="preload" as="image" href="train.webp" fetchpriority="high">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Noto+Sans+Devanagari:wght@700&family=Noto+Sans+Gurmukhi:wght@700&text=%20.02346%3AAIJMNRST%E0%A4%81%E0%A4%82%E0%A4%85%E0%A4%88%E0%A4%8A%E0%A4%9A%E0%A4%9C%E0%A4%A4%E0%A4%A6%E0%A4%A8%E0%A4%AE%E0%A4%B0%E0%A4%B2%E0%A4%B8%E0%A4%BE%E0%A5%80%E0%A5%81%E0%A5%83%E0%A5%87%E0%A5%8D%E0%A8%85%E0%A8%9C%E0%A8%A4%E0%A8%AE%E0%A8%B0%E0%A8%B8%E0%A8%BF%E0%A9%8D%E0%A9%B0&display=swap">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Sanskrit&family=Tiro+Gurmukhi&display=swap&text=%20%21%27%28%29%2C-.0123456789%3A%3B%3F%E0%A4%81%E0%A4%82%E0%A4%83%E0%A4%85%E0%A4%86%E0%A4%88%E0%A4%8A%E0%A4%8F%E0%A4%94%E0%A4%95%E0%A4%96%E0%A4%97%E0%A4%98%E0%A4%9A%E0%A4%9C%E0%A4%9F%E0%A4%A1%E0%A4%A3%E0%A4%A4%E0%A4%A6%E0%A4%A8%E0%A4%AA%E0%A4%AC%E0%A4%AD%E0%A4%AE%E0%A4%AF%E0%A4%B0%E0%A4%B2%E0%A4%B5%E0%A4%B6%E0%A4%B7%E0%A4%B8%E0%A4%B9%E0%A4%BC%E0%A4%BE%E0%A4%BF%E0%A5%80%E0%A5%81%E0%A5%82%E0%A5%83%E0%A5%87%E0%A5%8B%E0%A5%8D%E0%A5%A4%E0%A5%A5%E0%A8%85%E0%A8%9C%E0%A8%A4%E0%A8%AE%E0%A8%B0%E0%A8%B8%E0%A8%BF%E0%A9%8D%E0%A9%B0%E2%80%93%E2%80%99%E2%80%A6">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Imperial+Script&family=Marcellus&display=swap">
 <style>
 :root{--ivory:#f6d5cc;--ink:#4f1c2a;--wine:#7a1428;--line:#b3764f;--white:#fff6f0;--script:'Imperial Script','Snell Roundhand',cursive;--caps:Marcellus,'EB Garamond',Georgia,serif;--deva:'Tiro Devanagari Sanskrit','Kohinoor Devanagari',serif}
 *{box-sizing:border-box;min-width:0}
@@ -311,6 +312,17 @@ section{position:relative}
 </style>
 </head>
 <body class="shut load">
+<script>
+/* opening ticket, the first thing on screen however slow the connection. The tap that opens it also lets the song start */
+{
+  const root = document.documentElement, aao = document.createElement('div');
+  aao.id = 'aao'; aao.setAttribute('role', 'dialog'); aao.setAttribute('aria-modal', 'true'); aao.setAttribute('aria-label', 'Your ticket to the wedding');
+  const t = (en, hi) => `<span class="bhasha"><span lang="en">${en}</span><span lang="hi" aria-hidden="true">${hi}</span></span>`, row = (...x) => `<div><dt>${t(x[0], x[1])}</dt><dd>${t(x[2], x[3])}</dd></div>`;
+  aao.innerHTML = `<div class="ticket"><header>${t('BARAAT EXPRESS', 'बारात एक्सप्रेस')}</header><div class="body"><h2>${t('Akash', 'आकाश')}<small>${t('weds', 'संग')}</small>${t('Akanksha', 'आकांक्षा')}</h2><dl>${row('From', 'कहाँ से', 'Your home', 'आपका घर')}${row('To', 'कहाँ तक', 'Amritsar Jn.', 'अमृतसर जं.')}${row('Passengers', 'यात्री', 'You and family', 'आप और परिवार')}${row('Travel dates', 'यात्रा की तारीख', '8 to 11 March', '8 से 11 मार्च')}</dl></div><div class="stub"><button type="button">${t('Open the invitation', 'निमंत्रण खोलें')}</button><p>${t('Best with the sound on', 'आवाज़ चालू रखें')}</p><p class="tagl">#AkashKiAkanksha</p></div></div>`;
+  root.classList.add('ruko'); document.body.append(aao);
+  aao.onclick = () => { aao.dataset.tap = 1; aao.querySelector('button').style.opacity = .6; };
+}
+</script>
 <div id="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <header id="top"><a href="#rail" aria-label="Akash and Akanksha, back to the start"></a><nav aria-label="Main"><a href="#invite">Invitation</a><a href="#ring">Celebrations</a><a href="#rsvp">RSVP</a></nav></header>
 <p id="tag" aria-hidden="true">#AkashKiAkanksha</p>
@@ -334,10 +346,10 @@ section{position:relative}
 </div></section>
 
 <section id="gate"><div class="stage">
-  <div class="bless"><p class="om" lang="sa">॥ श्री गणेशाय नमः ॥</p><img src="ganesh.webp" alt="Ganesh ji, one hand raised in blessing"><p class="sh" lang="sa">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥</p></div>
+  <div class="bless"><p class="om" lang="sa">॥ श्री गणेशाय नमः ॥</p><img loading="lazy" src="ganesh.webp" alt="Ganesh ji, one hand raised in blessing"><p class="sh" lang="sa">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥</p></div>
   <div class="glow"></div>
-  <div class="pal"><div class="doors"><img src="door.webp" alt=""><span><img src="door.webp" alt=""></span></div>
-    <picture><source media="(max-aspect-ratio:9/16)" srcset="gate-m.webp"><img src="gate.webp" alt=""></picture>
+  <div class="pal"><div class="doors"><img loading="lazy" src="door.webp" alt=""><span><img loading="lazy" src="door.webp" alt=""></span></div>
+    <picture><source media="(max-aspect-ratio:9/16)" srcset="gate-m.webp"><img loading="lazy" src="gate.webp" alt=""></picture>
     <button id="medal" aria-label="Open the doors to the invitation of Akash and Akanksha"></button></div>
   <p id="hint">Scroll to open</p>
 </div></section>
@@ -357,20 +369,20 @@ section{position:relative}
   <p class="dt"><span>March</span><b>8 – 11</b><span>2027</span></p>
 </div></section>
 
-<section class="ev" id="ring" style="--c:#8a2340"><div class="ruk"><div class="win"><img src="window.webp" alt=""><div class="in">
-    <img class="bg" src="w-rose.webp" alt=""><img class="fl" src="blossom.webp" alt="" style="width:95%;left:-34%;top:-16%;transform:scaleX(-1)"><img class="fl" src="blossom.webp" alt="" style="width:80%;right:-34%;top:-14%"><img class="art r1" src="shagun.webp" style="width:112%" alt="Illustration of the Tilak: Akanksha's brother puts a tilak on Akash's forehead while her family offers him a laddoo, with mithai, dry fruits, a shagun envelope and a watch in front"><img class="art r2" src="ring.webp" style="width:103%" alt="Illustration of Akash on one knee, offering Akanksha a ring"></div></div></div>
+<section class="ev" id="ring" style="--c:#8a2340"><div class="ruk"><div class="win"><img loading="lazy" src="window.webp" alt=""><div class="in">
+    <img loading="lazy" class="bg" src="w-rose.webp" alt=""><img loading="lazy" class="fl" src="blossom.webp" alt="" style="width:95%;left:-34%;top:-16%;transform:scaleX(-1)"><img loading="lazy" class="fl" src="blossom.webp" alt="" style="width:80%;right:-34%;top:-14%"><img loading="lazy" class="art r1" src="shagun.webp" style="width:112%" alt="Illustration of the Tilak: Akanksha's brother puts a tilak on Akash's forehead while her family offers him a laddoo, with mithai, dry fruits, a shagun envelope and a watch in front"><img loading="lazy" class="art r2" src="ring.webp" style="width:103%" alt="Illustration of Akash on one knee, offering Akanksha a ring"></div></div></div>
   <div class="txt"><p class="hi" lang="hi">॥ तिलक एवं सगाई ॥</p><h2>Tilak &amp; Ring</h2><div class="rasm"><div class="ras" role="group" aria-label="Choose a ceremony"><button type="button" aria-pressed="true"><i>1</i>Tilak</button><button type="button" aria-pressed="false"><i>2</i>Ring</button></div><div class="bol2"><p class="bhav r1">In Punjab, they call it Shagun.</p><p class="bhav r2">Two rings, one big yes.</p></div></div><p class="when">Monday, 8 March 2027</p><p class="time">6:30 pm onwards</p><i class="dia"></i><p class="ven">Best Western</p><p class="adr">45 District Shopping Complex, <span style="white-space:nowrap">B-Block,</span> Ranjit Avenue, Amritsar, Punjab 143001</p><div class="go"></div></div></section>
 
-<section class="ev" id="mehendi" style="--c:#22513a"><div class="win"><img src="window.webp" alt=""><div class="in">
-    <img class="bg" src="w-green.webp" alt=""><img class="fl" src="leaves.webp" alt="" style="width:62%;left:-20%;top:-7%;transform:rotate(150deg)"><img class="fl" src="leaves.webp" alt="" style="width:62%;right:-20%;top:-7%;transform:scaleX(-1) rotate(150deg)"><img class="art" src="mehendi-cone.webp" style="width:112%" alt="Illustration of Akash seated on a rug with his palm held out while a woman applies mehendi from a cone, and two more women doing the same behind them"></div></div>
+<section class="ev" id="mehendi" style="--c:#22513a"><div class="win"><img loading="lazy" src="window.webp" alt=""><div class="in">
+    <img loading="lazy" class="bg" src="w-green.webp" alt=""><img loading="lazy" class="fl" src="leaves.webp" alt="" style="width:62%;left:-20%;top:-7%;transform:rotate(150deg)"><img loading="lazy" class="fl" src="leaves.webp" alt="" style="width:62%;right:-20%;top:-7%;transform:scaleX(-1) rotate(150deg)"><img loading="lazy" class="art" src="mehendi-cone.webp" style="width:112%" alt="Illustration of Akash seated on a rug with his palm held out while a woman applies mehendi from a cone, and two more women doing the same behind them"></div></div>
   <div class="txt"><p class="hi" lang="hi">॥ मेहंदी ॥</p><h2>Mehendi</h2><p class="bhav">Find her name in his hands.</p><p class="when">Tuesday, 9 March 2027</p><p class="time">11:30 am onwards</p><i class="dia"></i><p class="ven">HK Clarks Inn</p><p class="adr">District Shopping Complex, <span style="white-space:nowrap">SU-14,</span> <span style="white-space:nowrap">B-Block,</span> Ranjit Avenue, Amritsar, Punjab 143001</p><div class="go"></div></div></section>
 
-<section class="ev" id="haldi" style="--c:#7c3c04"><div class="win"><img src="window.webp" alt=""><div class="in">
-    <img class="bg" src="w-haldi.webp" alt=""><svg class="fl" id="mala" viewBox="0 0 300 130" style="left:0;top:0;width:100%"></svg><img class="art" src="haldi.webp" style="width:112%" alt="Illustration of Akash seated while the men and women of his family put haldi on him"></div></div>
+<section class="ev" id="haldi" style="--c:#7c3c04"><div class="win"><img loading="lazy" src="window.webp" alt=""><div class="in">
+    <img loading="lazy" class="bg" src="w-haldi.webp" alt=""><svg class="fl" id="mala" viewBox="0 0 300 130" style="left:0;top:0;width:100%"></svg><img loading="lazy" class="art" src="haldi.webp" style="width:112%" alt="Illustration of Akash seated while the men and women of his family put haldi on him"></div></div>
   <div class="txt"><p class="hi" lang="hi">॥ हल्दी ॥</p><h2>Haldi</h2><p class="bhav">Nobody leaves without turning yellow.</p><p class="when">Tuesday, 9 March 2027</p><p class="time">6:30 pm onwards</p><i class="dia"></i><p class="ven">HK Clarks Inn</p><p class="adr">District Shopping Complex, <span style="white-space:nowrap">SU-14,</span> <span style="white-space:nowrap">B-Block,</span> Ranjit Avenue, Amritsar, Punjab 143001</p><div class="go"></div></div></section>
 
-<section class="ev" id="wedding" style="--c:#f6cc70"><div class="win"><img src="window.webp" alt=""><div class="in">
-    <img class="bg" src="w-dusk.webp" alt=""><svg class="fl" id="stars" viewBox="0 0 300 200" style="left:0;top:0;width:100%"></svg><img class="art" src="pavilion.webp" style="width:158%" alt=""><img class="art" src="couple.webp" style="width:66%;bottom:0" alt="Caricature of Akash in a white sherwani and Akanksha in a red lehenga, hand in hand under a flower-draped pavilion"></div></div>
+<section class="ev" id="wedding" style="--c:#f6cc70"><div class="win"><img loading="lazy" src="window.webp" alt=""><div class="in">
+    <img loading="lazy" class="bg" src="w-dusk.webp" alt=""><svg class="fl" id="stars" viewBox="0 0 300 200" style="left:0;top:0;width:100%"></svg><img loading="lazy" class="art" src="pavilion.webp" style="width:158%" alt=""><img loading="lazy" class="art" src="couple.webp" style="width:66%;bottom:0" alt="Caricature of Akash in a white sherwani and Akanksha in a red lehenga, hand in hand under a flower-draped pavilion"></div></div>
   <div class="txt"><p class="hi" lang="hi">॥ शुभ विवाह ॥</p><h2>Wedding</h2><p class="bhav">The baraat dances in. So do you.</p><p class="when">Wednesday, 10 March 2027</p>
     <ol class="eve"><li><span>Baraat leaves<br>HK&nbsp;Clarks&nbsp;Inn</span><b>7:00 pm</b></li><li><span>Reception of Barat<br>at Ameera&nbsp;Farms</span><b>7:30 pm</b></li><li><span>Dinner</span><b>9:00 pm</b></li></ol>
     <i class="dia"></i><p class="ven">Ameera Farms</p><p class="adr">Raja Sansi Road, Kamboj, Amritsar, Kanboh, Punjab 143101</p><div class="go"></div></div></section>
@@ -383,7 +395,7 @@ section{position:relative}
       <radialGradient id="warm"><stop stop-color="#ffdf8a" stop-opacity=".85"/><stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/></radialGradient>
       <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#3a0612" stop-opacity=".6"/><stop offset=".22" stop-color="#3a0612" stop-opacity="0"/><stop offset=".8" stop-color="#3a0612" stop-opacity="0"/><stop offset="1" stop-color="#3a0612" stop-opacity=".55"/></linearGradient></defs>
     <circle cx="550" cy="470" r="270" fill="url(#warm)" opacity=".5"/>
-    <image href="palki.webp" width="1100" height="760"/>
+    <image data-href="palki.webp" width="1100" height="760"/>
     <g clip-path="url(#seat)"><circle cx="550" cy="430" r="120" fill="url(#warm)"/><image href="couple.webp" width="673" height="922" transform="translate(124.500 138) scale(.955)" clip-path="url(#her)"/><rect x="410" y="340" width="280" height="260" fill="url(#dusk)"/></g>
     <clipPath id="her"><path d="M372 250H540V500H372Z"/></clipPath>
     <circle cx="316" cy="394" r="74" fill="url(#warm)"/><circle cx="784" cy="394" r="74" fill="url(#warm)"/>
@@ -404,7 +416,7 @@ section{position:relative}
 <section id="chutti"><h2>Apply your leaves, pack your bags <em>and come to enjoy!</em></h2>
   <div class="desk"><div class="arzi"><p class="to">To: The Boss<br>Subject: <b>Very urgent leave</b></p>
     <p>Respected Boss,</p><p>I need leave from <b>8 to 11 March</b>. Akash is getting married in Amritsar, and the baraat cannot dance without me.</p><p>I will come back happy, and two kilos heavier.</p><p class="sig">Yours, already packing</p><span class="mohar" aria-label="Leave approved">Approved<small>Chutti manzoor hai</small></span></div>
-  <div class="pack"><svg viewBox="0 40 620 350" role="img" aria-label="A burgundy travel trunk with festive clothes peeking out"><image href="bag.webp" width="620" height="420"/><g text-anchor="middle" fill="#7a1428"><text x="310" y="303" font-family="'Imperial Script',cursive" font-size="35">Akash ki shaadi</text><text x="310" y="331" font-family="Marcellus,serif" font-size="17" letter-spacing="3">TO AMRITSAR</text></g></svg>
+  <div class="pack"><svg viewBox="0 40 620 350" role="img" aria-label="A burgundy travel trunk with festive clothes peeking out"><image data-href="bag.webp" width="620" height="420"/><g text-anchor="middle" fill="#7a1428"><text x="310" y="303" font-family="'Imperial Script',cursive" font-size="35">Akash ki shaadi</text><text x="310" y="331" font-family="Marcellus,serif" font-size="17" letter-spacing="3">TO AMRITSAR</text></g></svg>
     <ul><li>Something yellow for Haldi</li><li>Shoes that can survive the baraat</li><li>A very empty stomach</li><li>Space for juttis and papad</li></ul></div></div>
   <a class="bhejo">Send this to your boss</a></section>
 
@@ -428,7 +440,7 @@ section{position:relative}
   <p class="fam">With love, the Upadhyay family</p></section>
 </main>
 
-<audio id="song" src="song.mp4" loop preload="auto"></audio><button id="gaana" class="wait" type="button"><i aria-hidden="true"><b></b><b></b><b></b></i><span>Play music</span></button>
+<audio id="song" src="song.mp4" loop preload="none"></audio><button id="gaana" class="wait" type="button"><i aria-hidden="true"><b></b><b></b><b></b></i><span>Play music</span></button>
 <script src="marks.js"></script>
 <script>
 {
@@ -447,7 +459,7 @@ const FIRST = new Date('2027-03-08T18:30:00+05:30');
 for (const k in EVENTS) {
   const [name, dates, place, note] = EVENTS[k], sec = $('#' + k);
   sec.querySelector('.go').innerHTML = `<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${q(place)}">View location</a><a target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=${q(name)}&dates=${dates}&ctz=Asia/Kolkata&location=${q(place)}${note ? `&details=${q(note)}` : ''}">Add to calendar</a>`;
-  sec.querySelector('.in').insertAdjacentHTML('beforeend', `<div class="leaf a"><img src="shutter-${k}.webp" alt=""></div><div class="leaf b"><img src="shutter-${k}.webp" alt=""></div>`);
+  sec.querySelector('.in').insertAdjacentHTML('beforeend', `<div class="leaf a"><img loading="lazy" src="shutter-${k}.webp" alt=""></div><div class="leaf b"><img loading="lazy" src="shutter-${k}.webp" alt=""></div>`);
 }
 const DAYS = ['Tilak & Ring', 'Mehendi', 'Haldi', 'Shaadi'];
 $('.days').innerHTML = DAYS.map(e => `<label><input type="checkbox" value="${e.replace('&', '&amp;')}" checked><span>${e.replace('&', '&amp;')}</span></label>`).join('');
@@ -498,7 +510,7 @@ const ICON = {
   fire: `<path d="M16 38H44L41 46H19Z" fill="${WINE}"/><path d="M30 12C33 21 41 25 38 33Q36 38 30 38T22 33C19 26 28 22 30 12Z" fill="${OCH}"/><path d="M30 23C32 28 35 30 33.500 34Q32 37 30 37T26.500 34C25 30 29 28 30 23Z" fill="#fbe3a0"/>` };
 const bay = (x, y, w, sp, bot) => { const hw = w / 2, c = x + hw, P = [], n = 5; for (let i = 0; i <= n; i++) { const t = i / n * Math.PI / 2; P.push([i === n ? 0 : hw * Math.pow(Math.cos(t), .86), sp - (sp - y) * Math.pow(Math.sin(t), 1.06)]); } let R = `M${x + w} ${bot}V${sp}`, L = ''; for (let i = 0; i < n; i++) { const [a, b] = [P[i], P[i + 1]], X = (a[0] + b[0]) / 2 - (b[1] - a[1]) * .42, Y = (a[1] + b[1]) / 2 + (b[0] - a[0]) * .42; R += `Q${c + X} ${Y} ${c + b[0]} ${b[1]}`; L = `Q${c - X} ${Y} ${c - a[0]} ${a[1]}` + L; } return R + L + `V${bot}Z`; };
 $$('svg[data-i]').forEach((e, i) => { const { i: k, sky, n } = e.dataset, inner = bay(20, 26, 120, 78, 182), dark = k === 'fire'; e.setAttribute('viewBox', '0 0 160 206'); e.setAttribute('aria-hidden', 'true');
-  e.innerHTML = `<defs><clipPath id="bay${i}"><path d="${inner}"/></clipPath></defs><path d="M6 200V20Q6 6 20 6H140Q154 6 154 20V200Z" fill="#fff6f0" stroke="${GOLDL}" stroke-width="1.400"/><path d="M2 196H158V205H2Z" fill="#fff6f0" stroke="${GOLDL}"/><g clip-path="url(#bay${i})"><image href="${sky}" x="0" y="20" width="170" height="170" preserveAspectRatio="xMidYMid slice"/><circle cx="80" cy="96" r="37" fill="#fff6f0" opacity="${dark ? .95 : .72}"/><g transform="translate(38.500 54.500) scale(1.380)">${ICON[k]}</g><path d="M20 146H140V182H20Z" fill="#7a1428"/></g><text x="80" y="171" text-anchor="middle" font-family="Marcellus,serif" font-size="19" fill="#fbe3b0">${n} March</text><path d="${inner}" fill="none" stroke="${GOLDL}" stroke-width="2"/>${flower(23, 25, 9, WINE, 8)}${flower(137, 25, 9, WINE, 8)}`; });
+  e.innerHTML = `<defs><clipPath id="bay${i}"><path d="${inner}"/></clipPath></defs><path d="M6 200V20Q6 6 20 6H140Q154 6 154 20V200Z" fill="#fff6f0" stroke="${GOLDL}" stroke-width="1.400"/><path d="M2 196H158V205H2Z" fill="#fff6f0" stroke="${GOLDL}"/><g clip-path="url(#bay${i})"><image data-href="${sky}" x="0" y="20" width="170" height="170" preserveAspectRatio="xMidYMid slice"/><circle cx="80" cy="96" r="37" fill="#fff6f0" opacity="${dark ? .95 : .72}"/><g transform="translate(38.500 54.500) scale(1.380)">${ICON[k]}</g><path d="M20 146H140V182H20Z" fill="#7a1428"/></g><text x="80" y="171" text-anchor="middle" font-family="Marcellus,serif" font-size="19" fill="#fbe3b0">${n} March</text><path d="${inner}" fill="none" stroke="${GOLDL}" stroke-width="2"/>${flower(23, 25, 9, WINE, 8)}${flower(137, 25, 9, WINE, 8)}`; });
 
 /* monogram medallion that holds the doors shut */
 $('#medal').innerHTML = `<svg viewBox="-100 -100 200 200" aria-hidden="true"><defs><radialGradient id="mg" cx=".38" cy=".3" r=".9"><stop stop-color="#fffdf6"/><stop offset="1" stop-color="#e6d5b4"/></radialGradient><path id="tp" d="M-58 0A58 58 0 0 1 58 0"/><path id="bp" d="M-67 0A67 67 0 0 0 67 0"/></defs>${Array.from({ length: 28 }, (_, i) => `<path transform="rotate(${i * 360 / 28}) translate(0 -76)" d="${petal(23, 9)}" fill="${i % 2 ? '#d99a2b' : '#a3203c'}"/>`).join('')}<circle r="80" fill="url(#mg)" stroke="${GOLDL}" stroke-width="2"/><circle r="74" fill="none" stroke="${GOLDL}"/><circle r="49" fill="none" stroke="${GOLDL}"/><g fill="#7a5418" font-family="Marcellus,serif" font-size="12.500" text-anchor="middle" letter-spacing="1"><text><textPath href="#tp" startOffset="50%">AKASH KI AKANKSHA</textPath></text><text><textPath href="#bp" startOffset="50%">AMRITSAR</textPath></text></g><svg x="-37" y="-37" width="74" height="74">${monogram('#7a1428').replace('<svg ', '<svg width="74" height="74" ')}</svg></svg>`;
@@ -587,7 +599,7 @@ const PICS = {
   'Durgiana Temple': { src: 'durgiana.jpg', x: 50, by: 'shankar s.', page: 'https://commons.wikimedia.org/wiki/File:Many_of_the_locals_we_had_spoken_to_were_delighted_that_the_Govt_has_sanctioned_funds_for_renovation_of_this_temple_(38049489065).jpg', lic: 'by/2.0' }
 };
 const STOPS = [['Taste of Amritsar', 'food.webp', 'Kulcha on a brass thali, a tall lassi and a heap of jalebi', ['Lubhaya Ram Aam Papad', 'Brijwasi Chaat Bhandar', 'Pehalwan Kulcha', 'Kesar Da Dhaba', 'Gian Di Lassi', 'Gurdas Ram Jalebi', 'Bansal Sweets', 'Kanha Sweets']], ['Bazaars & Souvenirs', 'shop.webp', 'Folded phulkari, embroidered juttis, papad and wadi', ['Hall Bazaar|Phulkari and Amritsari juttis', 'Papad-Wadi Bazaar|A taste of Amritsar to carry home']], ['Iconic Amritsar', 'fort.webp', 'A brick fort gateway', ['Golden Temple', 'Jallianwala Bagh', 'Durgiana Temple', 'Gobindgarh Fort', 'Attari–Wagah Border']]];
-$('.adda').insertAdjacentHTML('beforeend', STOPS.map(([t, im, alt, l], i) => `<article class="stop" id="stop${i + 1}" style="left:calc(110vw + var(--gap)*${i + 1})"><div class="chhat"></div><div class="takht"><span class="no">Stop ${i + 1}</span><h2>${t.replace('&', '&amp;')}</h2><ol>${l.map(n => { const [a, b] = n.split('|'); return `<li><a href="https://www.google.com/maps/search/?api=1&query=${q(PLACES[a][0] + ', Amritsar')}" data-place="${a}" target="_blank" rel="noopener">${a}</a>${b ? `<small>${b}</small>` : ''}</li>`; }).join('')}</ol></div><img src="${im}" alt="${alt}"></article>`).join(''));
+$('.adda').insertAdjacentHTML('beforeend', STOPS.map(([t, im, alt, l], i) => `<article class="stop" id="stop${i + 1}" style="left:calc(110vw + var(--gap)*${i + 1})"><div class="chhat"></div><div class="takht"><span class="no">Stop ${i + 1}</span><h2>${t.replace('&', '&amp;')}</h2><ol>${l.map(n => { const [a, b] = n.split('|'); return `<li><a href="https://www.google.com/maps/search/?api=1&query=${q(PLACES[a][0] + ', Amritsar')}" data-place="${a}" target="_blank" rel="noopener">${a}</a>${b ? `<small>${b}</small>` : ''}</li>`; }).join('')}</ol></div><img loading="lazy" src="${im}" alt="${alt}"></article>`).join(''));
 document.body.insertAdjacentHTML('beforeend', '<div id="naksha" role="dialog" aria-label="Map"><button type="button" aria-label="Close the map">\u00d7</button><h3></h3><p></p><div class="duo"><figure></figure><div class="map"></div></div><a class="open" target="_blank" rel="noopener">Open in Google Maps</a></div>');
 const naksha = $('#naksha'), mapBox = naksha.querySelector('.map'), pic = naksha.querySelector('figure'); let place = null, later = 0, openedAt = 0;
 function showMap(a) {
@@ -670,7 +682,7 @@ const naam = $('#naam'), letters = $$('.word span'), arth = $$('.arth p'); let w
 const measure = () => { letters.forEach(l => l.style.width = ''); wide = letters.map(l => l.getBoundingClientRect().width); };
 function spell() { const vh = innerHeight, r = naam.getBoundingClientRect(); if (r.bottom < 0 || r.top > vh) return; const p = still ? 1 : clamp(-r.top / (r.height - vh)), shut = ease(clamp((p - .12) / .28)) * (1 - ease(clamp((p - .58) / .2)));
   letters.forEach((l, i) => { if (!l.className) { l.style.width = wide[i] * (1 - shut) + 'px'; l.style.opacity = 1 - clamp(shut * 1.5); } });  if (!still) { arth[0].style.opacity = clamp((shut - .55) / .35); const open = 1 - clamp(shut / .45); arth[1].style.opacity = p < .5 ? open : 0; arth[2].style.opacity = p < .5 ? 0 : open; } }
-measure(); document.fonts.ready.then(() => { measure(); spell(); }); addEventListener('resize', () => { measure(); spell(); });
+measure(); document.fonts.ready.then(() => { measure(); spell(); }); document.fonts.addEventListener('loadingdone', () => { measure(); spell(); }); addEventListener('resize', () => { measure(); spell(); });
 const ask = () => { if (!raf) raf = requestAnimationFrame(paint); };
 addEventListener('scroll', ask, { passive: true }); addEventListener('resize', ask); paint();
 medal.onclick = () => { const to = gate.offsetTop + (gate.offsetHeight - innerHeight) * .86, from = scrollY, t0 = performance.now(), run = t => { const k = still ? 1 : clamp((t - t0) / 3600); scrollTo({ top: from + (to - from) * ease(k), behavior: 'instant' }); if (k < 1 && !stop) requestAnimationFrame(run); }; let stop = false; for (const e of ['wheel', 'touchstart', 'keydown']) addEventListener(e, () => stop = true, { once: true, passive: true }); requestAnimationFrame(run); };
@@ -682,6 +694,21 @@ function count() {
   if (!s) { $('#count').hidden = true; $('.until').textContent = 'The celebrations have begun'; clearInterval(clock); }
 }
 const clock = setInterval(count, 1000); count();
+}
+
+/* photos arrive scene by scene: the first scene gets the whole connection, the rest follow in page order, and anything close to the screen jumps the queue */
+{
+  const later = [...document.querySelectorAll('img[loading=lazy],image[data-href]')], first = [...document.querySelectorAll('.ride img:not([loading]),.ride image[href]')];
+  const load = e => new Promise(done => {
+    if (e.dataset.href) { e.addEventListener('load', done, { once: true }); e.addEventListener('error', done, { once: true }); e.setAttribute('href', e.dataset.href); delete e.dataset.href; }
+    else if (e.tagName !== 'IMG' || e.complete && e.naturalWidth) done();
+    else { e.addEventListener('load', done, { once: true }); e.addEventListener('error', done, { once: true }); e.loading = 'eager'; }
+  });
+  const near = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { near.unobserve(x.target); load(x.target.photo); } }), { rootMargin: '150% 0px' });
+  later.filter(e => e.dataset.href).forEach(e => { const s = e.closest('svg'); s.photo = e; near.observe(s); });
+  const next = async () => { while (later.length) await load(later.shift()); };
+  const ready = Promise.all(first.map(e => new Promise(done => { const i = new Image(); i.onload = i.onerror = done; i.src = e.getAttribute('src') || e.getAttribute('href'); })));
+  if (!navigator.connection?.saveData) Promise.race([ready, new Promise(r => setTimeout(r, 15000))]).then(() => { next(); next(); });
 }
 
 /* music: starts by itself where the browser allows it, otherwise on the guest's first tap, click or key. Loops until they leave, rests while the page is hidden */
@@ -709,15 +736,13 @@ const clock = setInterval(count, 1000); count();
 
 /* opening ticket: browsers only allow sound after a tap, so the tap that opens the invitation also starts the song */
 {
-  const root = document.documentElement, rest = [...document.body.children].filter(e => e.tagName !== 'SCRIPT' && e.id !== 'frame'), aao = document.createElement('div');
-  aao.id = 'aao'; aao.setAttribute('role', 'dialog'); aao.setAttribute('aria-modal', 'true'); aao.setAttribute('aria-label', 'Your ticket to the wedding');
-  const t = (en, hi) => `<span class="bhasha"><span lang="en">${en}</span><span lang="hi" aria-hidden="true">${hi}</span></span>`, row = (...x) => `<div><dt>${t(x[0], x[1])}</dt><dd>${t(x[2], x[3])}</dd></div>`;
-  aao.innerHTML = `<div class="ticket"><header>${t('BARAAT EXPRESS', 'बारात एक्सप्रेस')}</header><div class="body"><h2>${t('Akash', 'आकाश')}<small>${t('weds', 'संग')}</small>${t('Akanksha', 'आकांक्षा')}</h2><dl>${row('From', 'कहाँ से', 'Your home', 'आपका घर')}${row('To', 'कहाँ तक', 'Amritsar Jn.', 'अमृतसर जं.')}${row('Passengers', 'यात्री', 'You and family', 'आप और परिवार')}${row('Travel dates', 'यात्रा की तारीख', '8 to 11 March', '8 से 11 मार्च')}</dl></div><div class="stub"><button type="button">${t('Open the invitation', 'निमंत्रण खोलें')}</button><p>${t('Best with the sound on', 'आवाज़ चालू रखें')}</p><p class="tagl">#AkashKiAkanksha</p></div></div>`;
+  const root = document.documentElement, rest = [...document.body.children].filter(e => e.tagName !== 'SCRIPT' && e.id !== 'frame' && e.id !== 'aao'), aao = document.getElementById('aao');
   const badlo = setInterval(() => aao.classList.toggle('hindi'), 3800), top = () => scrollTo({ top: 0, behavior: 'instant' });
   /* every visit starts at the first scene, even after a refresh or from a link to a section */
   history.scrollRestoration = 'manual'; if (location.hash) history.replaceState(null, '', location.pathname + location.search); top(); addEventListener('load', top, { once: true });
-  rest.forEach(e => e.inert = true); root.classList.add('ruko'); document.body.append(aao); aao.querySelector('button').focus({ preventScroll: true });
+  rest.forEach(e => e.inert = true); aao.querySelector('button').focus({ preventScroll: true });
   aao.onclick = () => { if (aao.matches('.gaya')) return; clearInterval(badlo); top(); aao.classList.add('gaya'); rest.forEach(e => e.inert = false); root.classList.remove('ruko'); setTimeout(() => aao.remove(), 1100); };
+  if (aao.dataset.tap) aao.onclick();  /* tapped before the page was ready */
 }
 /* copy the hashtag */
 { const b = document.querySelector('.yaad button'), say = s => { b.textContent = s; setTimeout(() => b.textContent = 'Copy hashtag', 2200); };
