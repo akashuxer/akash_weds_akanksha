@@ -96,6 +96,13 @@ img,svg{display:block}a{color:inherit;text-underline-offset:4px}
 
 /* a small map card for each place */
 #aao{position:fixed;inset:0;z-index:39;display:grid;place-items:center;padding:34px;overflow:auto;cursor:pointer;background:radial-gradient(ellipse at 50% 42%,#8a1a33,#5c0c1e 62%,#3f0614);transition:opacity .7s .25s,visibility 0s .95s}#aao::before{content:"";position:absolute;inset:0;opacity:.16;background:var(--jaali) 50% 50%/72px 72px}#aao.gaya{opacity:0;visibility:hidden;pointer-events:none}html.ruko{overflow:hidden}html.ruko #gaana{visibility:hidden}
+/* the wedding hashtag: a zari strip on phones, in the top bar on wide screens, and large in three places */
+#tag{position:fixed;z-index:41;left:50%;translate:-50% 0;bottom:0;height:27px;padding:0 17px;display:flex;align-items:center;font:400 15px/1 var(--caps);letter-spacing:.02em;white-space:nowrap;color:#5c0c1e;background:linear-gradient(#f9e3a6,#e3b04f);border:1px solid #9c6a1e;border-bottom:0;border-radius:13px 13px 0 0;box-shadow:inset 0 2px 0 #fff3cd;pointer-events:none;transition:opacity .5s,visibility .5s}
+.shut #tag,html.ruko #tag{opacity:0;visibility:hidden}
+@media(min-width:800px){#tag{z-index:31;top:16px;bottom:auto;height:52px;padding:0;font-size:21px;background:none;border:0;box-shadow:none;color:var(--wine)}#top.raat~#tag{color:#f6cc70}}
+.ticket .tagl{font:400 19px/1.2 var(--caps)!important;color:var(--wine);margin:12px 0 0!important}
+.naam .tagl{font:400 clamp(22px,6vw,32px)/1.2 var(--caps);color:#f6cf86;margin-top:30px}
+.yaad{margin-top:38px;display:grid;justify-items:center;gap:6px}.yaad b{font:400 clamp(28px,8vw,46px)/1.15 var(--caps);color:#f6cf86}.yaad p{font:italic 500 21px/1.3 'EB Garamond',serif;max-width:19em;text-wrap:balance}.yaad button{margin-top:10px;min-height:48px;min-width:172px;padding:0 24px;border:1px solid #f6cf86;border-radius:24px;background:none;color:#ffe9cf;font:400 17px/1 var(--caps);cursor:pointer}.yaad button:hover{background:#7a1428}.yaad button:focus-visible{outline:3px solid #e0ac4e;outline-offset:3px}
 .ticket{position:relative;width:min(100%,400px);background:#fff6e6;color:var(--ink);border-radius:10px;filter:drop-shadow(0 20px 30px #1d000c88);transition:transform .8s cubic-bezier(.6,0,.8,.4)}#aao.gaya .ticket{transform:translateY(-70vh) rotate(-7deg)}
 .bhasha{display:inline-grid;align-items:center}dl .bhasha{justify-items:start}.bhasha>span{grid-area:1/1;transition:opacity .28s,transform .28s}#aao:not(.hindi) .bhasha [lang=en],#aao.hindi .bhasha [lang=hi]{transition-duration:.4s;transition-delay:.28s}.bhasha [lang=hi]{font-family:var(--deva);font-style:normal;letter-spacing:0;line-height:1.15;opacity:0;transform:translateY(7px)}#aao.hindi .bhasha [lang=hi]{opacity:1;transform:none}#aao.hindi .bhasha [lang=en]{opacity:0;transform:translateY(-7px)}.ticket h2 .bhasha{display:grid}.ticket h2>.bhasha [lang=hi]{font-size:.84em;line-height:1.2}@media(prefers-reduced-motion:reduce){.bhasha>span{transition:none!important;transform:none!important}}
 .ticket header{background:#7a1428;color:#f7d68b;border-radius:10px 10px 0 0;padding:13px 16px 12px;font:400 18px/1.2 var(--caps);letter-spacing:.14em}
@@ -288,6 +295,7 @@ section{position:relative}
 <body class="shut load">
 <div id="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <header id="top"><a href="#rail" aria-label="Akash and Akanksha, back to the start"></a><nav aria-label="Main"><a href="#invite">Invitation</a><a href="#ring">Celebrations</a><a href="#rsvp">RSVP</a></nav></header>
+<p id="tag" aria-hidden="true">#AkashKiAkanksha</p>
 
 <main>
 <section id="rail"><div class="ride">
@@ -320,6 +328,7 @@ section{position:relative}
   <h2 class="script">Akash ki Akanksha</h2>
   <div class="word" role="img" aria-label="Akanksha, with the letters of Akash picked out inside it"><span class="me">A</span><span class="me">K</span><span class="me">A</span><span>N</span><span>K</span><span class="me">S</span><span class="me">H</span><span>A</span></div>
   <div class="arth"><p>Akash means the sky.</p><p>Akanksha means a wish.</p></div>
+  <p class="tagl">#AkashKiAkanksha</p>
 </div></section>
 
 <section id="invite"><div class="card"><svg id="arch" viewBox="0 0 600 900" preserveAspectRatio="none" aria-hidden="true"></svg>
@@ -396,6 +405,7 @@ section{position:relative}
     <fieldset id="which"><legend>We will join</legend><div class="chips days"></div></fieldset>
     <div class="seal" aria-live="polite"><b></b><span></span></div>
     <p class="lb" id="sayit" aria-live="polite"></p><ul id="people"></ul></form>
+  <div class="yaad"><b>#AkashKiAkanksha</b><p>Post your photos with our hashtag, so we can find every one of them.</p><button type="button" aria-live="polite">Copy hashtag</button></div>
   <p class="fam">With love, the Upadhyay family</p></section>
 </main>
 
@@ -663,13 +673,16 @@ const clock = setInterval(count, 1000); count();
   const root = document.documentElement, rest = [...document.body.children].filter(e => e.tagName !== 'SCRIPT' && e.id !== 'frame'), aao = document.createElement('div');
   aao.id = 'aao'; aao.setAttribute('role', 'dialog'); aao.setAttribute('aria-modal', 'true'); aao.setAttribute('aria-label', 'Your ticket to the wedding');
   const t = (en, hi) => `<span class="bhasha"><span lang="en">${en}</span><span lang="hi" aria-hidden="true">${hi}</span></span>`, row = (...x) => `<div><dt>${t(x[0], x[1])}</dt><dd>${t(x[2], x[3])}</dd></div>`;
-  aao.innerHTML = `<div class="ticket"><header>${t('BARAAT EXPRESS', 'बारात एक्सप्रेस')}</header><div class="body"><h2>${t('Akash', 'आकाश')}<small>${t('weds', 'संग')}</small>${t('Akanksha', 'आकांक्षा')}</h2><dl>${row('From', 'कहाँ से', 'Your home', 'आपका घर')}${row('To', 'कहाँ तक', 'Amritsar Jn.', 'अमृतसर जं.')}${row('Passengers', 'यात्री', 'You and family', 'आप और परिवार')}${row('Travel dates', 'यात्रा की तारीख', '8 to 10 March', '8 से 10 मार्च')}</dl></div><div class="stub"><button type="button">${t('Open the invitation', 'निमंत्रण खोलें')}</button><p>${t('Best with the sound on', 'आवाज़ चालू रखें')}</p></div></div>`;
+  aao.innerHTML = `<div class="ticket"><header>${t('BARAAT EXPRESS', 'बारात एक्सप्रेस')}</header><div class="body"><h2>${t('Akash', 'आकाश')}<small>${t('weds', 'संग')}</small>${t('Akanksha', 'आकांक्षा')}</h2><dl>${row('From', 'कहाँ से', 'Your home', 'आपका घर')}${row('To', 'कहाँ तक', 'Amritsar Jn.', 'अमृतसर जं.')}${row('Passengers', 'यात्री', 'You and family', 'आप और परिवार')}${row('Travel dates', 'यात्रा की तारीख', '8 to 10 March', '8 से 10 मार्च')}</dl></div><div class="stub"><button type="button">${t('Open the invitation', 'निमंत्रण खोलें')}</button><p>${t('Best with the sound on', 'आवाज़ चालू रखें')}</p><p class="tagl">#AkashKiAkanksha</p></div></div>`;
   const badlo = setInterval(() => aao.classList.toggle('hindi'), 3800), top = () => scrollTo({ top: 0, behavior: 'instant' });
   /* every visit starts at the first scene, even after a refresh or from a link to a section */
   history.scrollRestoration = 'manual'; if (location.hash) history.replaceState(null, '', location.pathname + location.search); top(); addEventListener('load', top, { once: true });
   rest.forEach(e => e.inert = true); root.classList.add('ruko'); document.body.append(aao); aao.querySelector('button').focus({ preventScroll: true });
   aao.onclick = () => { if (aao.matches('.gaya')) return; clearInterval(badlo); top(); aao.classList.add('gaya'); rest.forEach(e => e.inert = false); root.classList.remove('ruko'); setTimeout(() => aao.remove(), 1100); };
 }
+/* copy the hashtag */
+{ const b = document.querySelector('.yaad button'), say = s => { b.textContent = s; setTimeout(() => b.textContent = 'Copy hashtag', 2200); };
+  b.onclick = async () => { const s = '#AkashKiAkanksha'; try { await navigator.clipboard.writeText(s); say('Copied'); } catch { const i = document.createElement('textarea'); i.value = s; i.style.cssText = 'position:fixed;top:0;opacity:0'; document.body.append(i); i.select(); const ok = document.execCommand('copy'); i.remove(); b.focus({ preventScroll: true }); say(ok ? 'Copied' : 'Press and hold to copy'); } }; }
 </script>
 </body>
 </html>
