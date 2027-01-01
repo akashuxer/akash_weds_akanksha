@@ -294,7 +294,7 @@ section{position:relative}
 .seal{border:3px double #17663a;border-width:5px;border-radius:8px;color:#17663a;padding:9px 20px 10px;rotate:-2.500deg;margin:2px 0 26px;max-width:100%}.seal b{display:block;font:400 33px/1.1 var(--script);overflow-wrap:anywhere}.seal span{font:400 19px/1.25 var(--caps);letter-spacing:.03em}.seal.no{color:var(--wine);border-color:var(--wine)}
 #reply fieldset{border:0;margin:0 0 24px;padding:0}.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:9px}
 #which[hidden]{display:none}.chips input{position:absolute;opacity:0;width:1px;height:1px}.chips span{display:block;font:400 17px/42px var(--caps);padding:0 17px;border:1px solid var(--line);border-radius:22px;cursor:pointer}.chips input:checked+span{background:var(--wine);border-color:var(--wine);color:#fff3dc}.chips input:focus-visible+span{outline:2px solid var(--wine);outline-offset:3px}
-#people{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#sayit{text-wrap:balance}#people{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:10px}
 #people li{border:1px solid #b3764f88;border-radius:5px;background:#fff;padding:14px 8px 6px;display:flex;flex-direction:column}
 #people b{display:block;font:400 19px/1.2 var(--caps);flex:1;margin-bottom:10px}
 #people .wa{display:block;margin:0;padding:0 6px;border:0;border-radius:22px;background:#17663a;color:#fff;font:400 16px/44px var(--caps);text-decoration:none}#people .wa:hover{background:#0f5430}
@@ -451,11 +451,11 @@ for (const k in EVENTS) {
 }
 const DAYS = ['Tilak & Ring', 'Mehendi', 'Haldi', 'Shaadi'];
 $('.days').innerHTML = DAYS.map(e => `<label><input type="checkbox" value="${e.replace('&', '&amp;')}" checked><span>${e.replace('&', '&amp;')}</span></label>`).join('');
-$('#people').innerHTML = PEOPLE.map(([n, t]) => `<li><b>${n}</b><a class="wa" target="_blank" rel="noopener" aria-label="Send your reply to ${n} on WhatsApp">WhatsApp</a><a class="tel" href="tel:+91${t}" aria-label="Call ${n}">${t.slice(0, 5)} ${t.slice(5)}</a></li>`).join('');
+$('#people').innerHTML = PEOPLE.map(([n, t]) => `<li><b>${n}</b><a class="wa" target="_blank" rel="noopener" aria-label="Message ${n} on WhatsApp">WhatsApp</a><a class="tel" href="tel:+91${t}" aria-label="Call ${n}">${t.slice(0, 5)} ${t.slice(5)}</a></li>`).join('');
 function reply() {
   const yes = $('.ans input:checked').value === 'yes', days = $$('.days input:checked').map(i => i.value), name = $('#who').value.trim();
   $('#which').hidden = !yes; $('.seal').classList.toggle('no', !yes); $('.seal b').textContent = name || 'Your family'; $('.seal span').textContent = yes ? 'Invitation accepted' : 'Sending blessings';
-  $('#sayit').textContent = yes ? 'Send your reply to' : 'Send your blessings to';
+  $('#sayit').textContent = yes ? 'For any queries, please reach out' : 'Send your blessings to';
   const text = (yes ? `Namaste! Invitation accepted, with joy.\nFamily: ${name}\nWe will join: ${days.length === DAYS.length || !days.length ? 'all the celebrations' : days.join(', ')}\nSee you in Amritsar!` : `Namaste!\nFamily: ${name}\nWe can\u2019t make it to Akash & Akanksha's wedding, but our blessings are with you both.`);
   $$('#people .wa').forEach((a, i) => a.href = `https://wa.me/91${PEOPLE[i][1]}?text=${q(text)}`);
 }
