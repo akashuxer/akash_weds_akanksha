@@ -236,6 +236,16 @@ section{position:relative}
 .leaf.a{left:0;transform-origin:0 50%}.leaf.b{right:0;transform-origin:100% 50%}.leaf.b img{transform:scaleX(-1)}
 .in::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;box-shadow:inset 0 14px 26px #1d000c80,inset 0 0 14px #1d000c66}
 .txt{display:grid;justify-items:center;margin-top:24px;position:relative}.txt::before{content:"";position:absolute;inset:-34px -40px;z-index:-1;background:var(--clear);filter:blur(22px);border-radius:80px;opacity:.9}
+/* two ceremonies in one window: the shutters close on Shagun and open on Ring */
+#ring:not(.do) .r2,#ring.do .r1{visibility:hidden}
+.ras{display:flex;gap:10px;margin-top:14px}.ras button{display:flex;align-items:center;gap:9px;min-height:44px;padding:0 18px 0 8px;border:1px solid var(--c);border-radius:22px;background:none;color:var(--c);font:400 17px/1 var(--caps);cursor:pointer}.ras i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#8a234022;font:600 17px/1 'EB Garamond',serif;font-variant-numeric:lining-nums}.ras [aria-pressed=true]{background:var(--c);color:#fff6e4}.ras [aria-pressed=true] i{background:#fff6e4;color:var(--c)}.ras button:focus-visible{outline:3px solid #c98a3c;outline-offset:3px}
+.bol2{display:grid;justify-items:center}.bol2 p{grid-area:1/1}
+/* the window holds still while scrolling closes Shagun and opens Ring */
+#ring{--w:min(calc(100vw - 32px),43svh,560px);--h:calc(var(--w)*1.3112);--pin:max(80px,calc(50svh - var(--h)/2 - 46px));align-items:start}#ring .ruk{height:calc(var(--h) + 150svh + 110px)}
+#ring .win{position:sticky;top:var(--pin);width:var(--w);margin-bottom:110px}
+.win .rasm{position:absolute;top:calc(100% + 8px);left:50%;translate:-50%;width:min(100vw - 50px,420px);display:grid;justify-items:center;text-align:center;color:var(--ink)}.win .ras{margin-top:0}.win .rasm::before{content:"";position:absolute;inset:-6px -14px -12px;z-index:-1;background:var(--clear);filter:blur(14px);border-radius:50px;opacity:.9}
+@media(min-width:900px){#ring{--w:min(40vw,64svh);--pin:calc(50svh - var(--h)/2);height:260svh;padding-block:0}#ring .ruk{height:100%}#ring .win{margin-block:var(--pin)}#ring .txt{position:sticky;top:0;height:100svh;align-content:center}#ring .txt::before{inset:12svh -40px}}
+.bhav{font:italic 500 21px/1.3 'EB Garamond',serif;max-width:17em;text-wrap:balance;margin-top:8px}
 .hi{font:400 24px/1.3 var(--deva);color:var(--c)}
 .txt h2{font-family:var(--script);font-size:clamp(62px,17.5vw,104px);line-height:1;color:var(--c);padding:0 .1em}
 .when{font:400 18px/1.3 var(--caps);margin-top:12px;padding-top:14px;border-top:1px solid var(--line);min-width:min(290px,76vw)}
@@ -339,21 +349,21 @@ section{position:relative}
   <p class="dt"><span>March</span><b>8 – 10</b><span>2027</span></p>
 </div></section>
 
-<section class="ev" id="ring" style="--c:#8a2340"><div class="win"><img src="window.webp" alt=""><div class="in">
-    <img class="bg" src="w-rose.webp" alt=""><img class="fl" src="blossom.webp" alt="" style="width:95%;left:-34%;top:-16%;transform:scaleX(-1)"><img class="fl" src="blossom.webp" alt="" style="width:80%;right:-34%;top:-14%"><img class="art" src="ring.webp" style="width:103%" alt="Illustration of Akash on one knee, offering Akanksha a ring"></div></div>
-  <div class="txt"><p class="hi" lang="hi">॥ तिलक एवं सगाई ॥</p><h2>Tilak &amp; Ring</h2><p class="when">Monday, 8 March 2027</p><p class="time">6:30 pm onwards</p><i class="dia"></i><p class="ven">Best Western</p><p class="adr">45 District Shopping Complex, <span style="white-space:nowrap">B-Block,</span> Ranjit Avenue, Amritsar, Punjab 143001</p><div class="go"></div></div></section>
+<section class="ev" id="ring" style="--c:#8a2340"><div class="ruk"><div class="win"><img src="window.webp" alt=""><div class="in">
+    <img class="bg" src="w-rose.webp" alt=""><img class="fl" src="blossom.webp" alt="" style="width:95%;left:-34%;top:-16%;transform:scaleX(-1)"><img class="fl" src="blossom.webp" alt="" style="width:80%;right:-34%;top:-14%"><img class="art r1" src="shagun.webp" style="width:112%" alt="Illustration of the Tilak: Akanksha's brother puts a tilak on Akash's forehead while her family offers him a laddoo, with mithai, dry fruits, a shagun envelope and a watch in front"><img class="art r2" src="ring.webp" style="width:103%" alt="Illustration of Akash on one knee, offering Akanksha a ring"></div></div></div>
+  <div class="txt"><p class="hi" lang="hi">॥ तिलक एवं सगाई ॥</p><h2>Tilak &amp; Ring</h2><div class="rasm"><div class="ras" role="group" aria-label="Choose a ceremony"><button type="button" aria-pressed="true"><i>1</i>Tilak</button><button type="button" aria-pressed="false"><i>2</i>Ring</button></div><div class="bol2"><p class="bhav r1">In Punjab, they call it Shagun.</p><p class="bhav r2">Two rings, one big yes.</p></div></div><p class="when">Monday, 8 March 2027</p><p class="time">6:30 pm onwards</p><i class="dia"></i><p class="ven">Best Western</p><p class="adr">45 District Shopping Complex, <span style="white-space:nowrap">B-Block,</span> Ranjit Avenue, Amritsar, Punjab 143001</p><div class="go"></div></div></section>
 
 <section class="ev" id="mehendi" style="--c:#22513a"><div class="win"><img src="window.webp" alt=""><div class="in">
     <img class="bg" src="w-green.webp" alt=""><img class="fl" src="leaves.webp" alt="" style="width:62%;left:-20%;top:-7%;transform:rotate(150deg)"><img class="fl" src="leaves.webp" alt="" style="width:62%;right:-20%;top:-7%;transform:scaleX(-1) rotate(150deg)"><img class="art" src="mehendi-cone.webp" style="width:112%" alt="Illustration of Akash seated on a rug with his palm held out while a woman applies mehendi from a cone, and two more women doing the same behind them"></div></div>
-  <div class="txt"><p class="hi" lang="hi">॥ मेहंदी ॥</p><h2>Mehendi</h2><p class="when">Tuesday, 9 March 2027</p><p class="time">11:30 am onwards</p><i class="dia"></i><p class="ven">HK Clarks Inn</p><p class="adr">District Shopping Complex, <span style="white-space:nowrap">SU-14,</span> <span style="white-space:nowrap">B-Block,</span> Ranjit Avenue, Amritsar, Punjab 143001</p><div class="go"></div></div></section>
+  <div class="txt"><p class="hi" lang="hi">॥ मेहंदी ॥</p><h2>Mehendi</h2><p class="bhav">Find his name in her hands.</p><p class="when">Tuesday, 9 March 2027</p><p class="time">11:30 am onwards</p><i class="dia"></i><p class="ven">HK Clarks Inn</p><p class="adr">District Shopping Complex, <span style="white-space:nowrap">SU-14,</span> <span style="white-space:nowrap">B-Block,</span> Ranjit Avenue, Amritsar, Punjab 143001</p><div class="go"></div></div></section>
 
 <section class="ev" id="haldi" style="--c:#7c3c04"><div class="win"><img src="window.webp" alt=""><div class="in">
     <img class="bg" src="w-haldi.webp" alt=""><svg class="fl" id="mala" viewBox="0 0 300 130" style="left:0;top:0;width:100%"></svg><img class="art" src="haldi.webp" style="width:112%" alt="Illustration of Akash seated while the men and women of his family put haldi on him"></div></div>
-  <div class="txt"><p class="hi" lang="hi">॥ हल्दी ॥</p><h2>Haldi</h2><p class="when">Tuesday, 9 March 2027</p><p class="time">6:30 pm onwards</p><i class="dia"></i><p class="ven">HK Clarks Inn</p><p class="adr">District Shopping Complex, <span style="white-space:nowrap">SU-14,</span> <span style="white-space:nowrap">B-Block,</span> Ranjit Avenue, Amritsar, Punjab 143001</p><div class="go"></div></div></section>
+  <div class="txt"><p class="hi" lang="hi">॥ हल्दी ॥</p><h2>Haldi</h2><p class="bhav">Nobody leaves without turning yellow.</p><p class="when">Tuesday, 9 March 2027</p><p class="time">6:30 pm onwards</p><i class="dia"></i><p class="ven">HK Clarks Inn</p><p class="adr">District Shopping Complex, <span style="white-space:nowrap">SU-14,</span> <span style="white-space:nowrap">B-Block,</span> Ranjit Avenue, Amritsar, Punjab 143001</p><div class="go"></div></div></section>
 
 <section class="ev" id="wedding" style="--c:#f6cc70"><div class="win"><img src="window.webp" alt=""><div class="in">
     <img class="bg" src="w-dusk.webp" alt=""><svg class="fl" id="stars" viewBox="0 0 300 200" style="left:0;top:0;width:100%"></svg><img class="art" src="pavilion.webp" style="width:158%" alt=""><img class="art" src="couple.webp" style="width:66%;bottom:0" alt="Caricature of Akash in a white sherwani and Akanksha in a red lehenga, hand in hand under a flower-draped pavilion"></div></div>
-  <div class="txt"><p class="hi" lang="hi">॥ शुभ विवाह ॥</p><h2>Wedding</h2><p class="when">Wednesday, 10 March 2027</p>
+  <div class="txt"><p class="hi" lang="hi">॥ शुभ विवाह ॥</p><h2>Wedding</h2><p class="bhav">The baraat dances in. So do you.</p><p class="when">Wednesday, 10 March 2027</p>
     <ol class="eve"><li><span>Baraat leaves<br>HK&nbsp;Clarks&nbsp;Inn</span><b>7:00 pm</b></li><li><span>Reception of Barat<br>at Ameera&nbsp;Farms</span><b>7:30 pm</b></li><li><span>Dinner</span><b>9:00 pm</b></li></ol>
     <i class="dia"></i><p class="ven">Ameera Farms</p><p class="adr">Raja Sansi Road, Kamboj, Amritsar, Kanboh, Punjab 143101</p><div class="go"></div></div></section>
 
@@ -614,6 +624,26 @@ function travel() {
 const still = matchMedia('(prefers-reduced-motion:reduce)').matches, clamp = v => Math.max(0, Math.min(1, v)), ease = t => t * t * (3 - 2 * t);
 const gate = $('#gate'), pal = $('.pal'), dl = $('.doors>img'), dr = $('.doors>span'), medal = $('#medal'), hint = $('#hint'), bless = $('.bless'), glow = $('.glow');
 const wins = $$('.win').map(w => [w, ...w.querySelectorAll('.leaf')]);
+/* Tilak first, then Ring: scrolling closes the shutters, changes the picture and opens them again */
+const rasam = { w: $('#ring .win'), k: 1, now: 0, wide: matchMedia('(min-width:900px)'),
+  place() { this.wide.matches ? $('#ring h2').after($('.rasm')) : this.w.append($('.rasm')); },
+  /* page position where the window stops, and how far the page scrolls while it is held */
+  span() {
+    const s = $('#ring'), top = s.getBoundingClientRect().top + scrollY;
+    if (this.wide.matches) return [top, s.offsetHeight - innerHeight];
+    const ruk = $('#ring .ruk');
+    return [ruk.getBoundingClientRect().top + scrollY - parseFloat(getComputedStyle(this.w).top), ruk.offsetHeight - this.w.offsetHeight - 110];
+  },
+  move() {
+    const [from, long] = this.span(), p = clamp((scrollY - from) / long), n = p > .5 ? 1 : 0;
+    this.k = still ? 1 : p < .5 ? 1 - ease(clamp((p - .28) / .19)) : ease(clamp((p - .53) / .22));
+    if (n === this.now) return;
+    this.now = n; $('#ring').classList.toggle('do', n === 1);
+    $$('.ras button').forEach((b, i) => b.setAttribute('aria-pressed', i === n));
+  },
+  go(n) { const [from, long] = this.span(); scrollTo({ top: from + long * (n ? .84 : .1), behavior: still ? 'instant' : 'smooth' }); } };
+rasam.place(); rasam.wide.addEventListener('change', () => { rasam.place(); ask(); });
+$$('.ras button').forEach((b, i) => b.onclick = () => rasam.go(i));
 let raf = 0;
 function paint() {
   raf = 0; travel(); spell(); walk(); const vh = innerHeight, p = clamp(-gate.getBoundingClientRect().top / (gate.offsetHeight - vh));
@@ -624,7 +654,7 @@ function paint() {
   pal.style.transform = still ? 'none' : `scale(${1 + zoom * 2.3})`; pal.style.opacity = 1 - clamp((p - (still ? .5 : .56)) / .16); pal.style.visibility = p > .73 ? 'hidden' : '';
   bless.style.transform = still ? 'none' : `scale(${.62 + .38 * zoom})`; bless.style.opacity = clamp((p - .1) / .3); glow.style.opacity = 1 - zoom;
   document.body.classList.toggle('shut', p < .8);
-  for (const [w, a, b] of wins) { const r = w.getBoundingClientRect(); if (r.bottom < -100 || r.top > vh + 100) continue; const o = ease(clamp((vh * .8 - (r.top + r.height * .5)) / (vh * .34))); a.style.transform = `rotateY(${o * 86}deg)`; b.style.transform = `rotateY(${-o * 86}deg)`; }
+  for (const [w, a, b] of wins) { const r = w.getBoundingClientRect(); if (r.bottom < -100 || r.top > vh + 100) continue; let o = ease(clamp((vh * .8 - (r.top + r.height * .5)) / (vh * .34))); if (w === rasam.w) { rasam.move(); o *= rasam.k; } a.style.transform = `rotateY(${o * 86}deg)`; b.style.transform = `rotateY(${-o * 86}deg)`; }
 }
 /* Akanksha closes up to Akash, then opens again with his letters lit */
 const naam = $('#naam'), letters = $$('.word span'), arth = $$('.arth p'); let wide = [];
