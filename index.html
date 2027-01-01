@@ -168,12 +168,12 @@ section{position:relative}
 .tt,.tf{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 -18px;padding:13px 26px;background:var(--wine);color:#ffe3b0;font:400 15px/1.3 var(--caps);white-space:nowrap}.tt b{font-weight:400;font-size:20px}
 .tf{background:none;color:var(--wine);border-top:2px dashed #b3764f99}.bars{flex:1;max-width:150px;height:30px;background:repeating-linear-gradient(90deg,#4f1c2a 0 2px,#0000 2px 5px,#4f1c2a 5px 9px,#0000 9px 11px,#4f1c2a 11px 12px,#0000 12px 16px)}
 #days li{display:grid;grid-template-columns:92px minmax(0,1fr);text-align:left;align-items:center}#days li+li{border-top:2px dashed #b3764f99}
-.day{text-align:center;padding:16px 12px 16px 0;border-right:1px solid #b3764f66;align-self:stretch;align-content:center}.day i{display:block;font:500 54px/.95 'EB Garamond',serif;font-variant-numeric:lining-nums;color:#b8650f;margin-bottom:4px}.day b{display:block;font:400 30px/1 var(--script);color:var(--wine)}.day span{font-size:15px;line-height:1.2;display:block;margin-top:4px}
+.day{text-align:center;padding:16px 12px 16px 0;border-right:1px solid #b3764f66;align-self:stretch;align-content:center}.day i{display:block;font:500 54px/.95 'EB Garamond',serif;font-variant-numeric:lining-nums;color:#b8650f;margin-bottom:4px}.day b{display:block;font:400 30px/1 var(--script);color:var(--wine)}#days [lang=pa]{font-family:'Tiro Gurmukhi',serif}.day b[lang=pa]{font-size:27px;line-height:1.25}.day span{font-size:15px;line-height:1.2;display:block;margin-top:4px}
 #days li a{display:block;text-decoration:none;padding:15px 0 15px 18px}#days li a+a{border-top:1px dotted #b3764f88}
 #days li a>*{display:block}#days li a b{font:400 24px/1.15 var(--caps);color:var(--wine)}#days li a em{font:italic 500 18.500px/1.25 'EB Garamond',serif;margin:2px 0 4px;text-wrap:balance}#days li a span{font-size:17px;line-height:1.25}#days li a:hover b{text-decoration:underline;text-underline-offset:4px}
 
 /* Akash, inside Akanksha */
-#naam{height:230svh;color:#ffe9cf;background:#5c0c1e}
+#naam{height:270svh;color:#ffe9cf;background:#5c0c1e}
 .naam::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 46%,#8a1a33,#5c0c1e 62%,#3f0614);z-index:-2}
 .naam::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.2;background:var(--jaali) 50% 50%/72px 72px;mask-image:radial-gradient(ellipse at 50% 46%,#0000 30%,#000 85%);-webkit-mask-image:radial-gradient(ellipse at 50% 46%,#0000 30%,#000 85%)}
 .naam .script{color:#f6cf86}.naam .gar{margin:0 auto 26px}
@@ -181,7 +181,7 @@ section{position:relative}
 .naam .script{font-size:clamp(58px,16.5vw,120px);padding:0 .1em}
 .word{display:flex;justify-content:center;font:400 clamp(47px,14.6vw,150px)/1.25 var(--caps);margin:5svh 0 4svh;color:#b9606c}
 .word span{display:block;overflow:hidden;white-space:nowrap}.word .me{color:#ffdf9a}
-.arth{display:grid;justify-items:center}.arth p{grid-area:1/1}.arth p:first-child{opacity:0}@media(prefers-reduced-motion:reduce){.arth p{grid-area:auto}.arth p:first-child{opacity:1}}
+.arth{display:grid;justify-items:center}.arth p{grid-area:1/1}.arth p:first-child,.arth .haan{opacity:0}@media(prefers-reduced-motion:reduce){.arth p{grid-area:auto}.arth p:first-child,.arth .haan{opacity:1}}
 .arth{font:italic 400 clamp(22px,6vw,32px)/1.3 'EB Garamond',serif;max-width:17em;text-wrap:balance}
 
 /* doli, before sunrise. --p runs 0 to 1 with the scroll and --m follows the mouse; each layer moves at its own speed */
@@ -327,7 +327,7 @@ section{position:relative}
 <section id="naam"><div class="naam"><div class="gar"></div>
   <h2 class="script">Akash ki Akanksha</h2>
   <div class="word" role="img" aria-label="Akanksha, with the letters of Akash picked out inside it"><span class="me">A</span><span class="me">K</span><span class="me">A</span><span>N</span><span>K</span><span class="me">S</span><span class="me">H</span><span>A</span></div>
-  <div class="arth"><p>Akash means the sky.</p><p>Akanksha means a wish.</p></div>
+  <div class="arth"><p>Akash means the sky.</p><p>Akanksha means a wish.</p><p class="haan">She was the wish. He was the sky.<br>The universe said yes.</p></div>
   <p class="tagl">#AkashKiAkanksha</p>
 </div></section>
 
@@ -374,12 +374,12 @@ section{position:relative}
   <div class="says"><p class="hi" lang="hi">॥ डोली ॥</p><h2>Taron ki chhaon mein</h2><p class="soon">Doli, in the early morning</p></div>
 </div></section>
 
-<section id="days"><p class="hi" lang="hi">एक, दो, तीन…</p><h2>Ek, do, teen, <em>shaadi!</em></h2><p class="sub">Three days, and you have a seat on all of them.</p>
+<section id="days"><p class="hi" lang="pa">ਇੱਕ, ਦੋ, ਤਿੰਨ…</p><h2>Ikk, do, tinn, <em>shaadi!</em></h2><p class="sub">Three days, and you have a seat on all of them.</p>
   <div class="tkt"><p class="tt"><b>Baraat Express</b><span>Family ticket</span></p>
   <ol>
-    <li><div class="day"><i>1</i><b>Ek</b><span>Mon<br>8 March</span></div><div><a href="#ring"><b>Tilak &amp; Ring</b><em>Two rings, one big yes</em><span>6:30 pm, Best Western</span></a></div></li>
-    <li><div class="day"><i>2</i><b>Do</b><span>Tue<br>9 March</span></div><div><a href="#mehendi"><b>Mehendi</b><em>Find his name in her hands</em><span>11:30 am, HK Clarks Inn</span></a><a href="#haldi"><b>Haldi</b><em>Nobody leaves without turning yellow</em><span>6:30 pm, HK Clarks Inn</span></a></div></li>
-    <li><div class="day"><i>3</i><b>Teen</b><span>Wed<br>10 March</span></div><div><a href="#wedding"><b>Shaadi</b><em>The baraat dances in. So do you.</em><span>7:00 pm, HK Clarks Inn</span><span>to Ameera Farms, 7:30 pm</span></a></div></li>
+    <li><div class="day"><i>1</i><b lang="pa">ਇੱਕ</b><span>Mon<br>8 March</span></div><div><a href="#ring"><b>Tilak &amp; Ring</b><em>Two rings, one big yes</em><span>6:30 pm, Best Western</span></a></div></li>
+    <li><div class="day"><i>2</i><b lang="pa">ਦੋ</b><span>Tue<br>9 March</span></div><div><a href="#mehendi"><b>Mehendi</b><em>Find his name in her hands</em><span>11:30 am, HK Clarks Inn</span></a><a href="#haldi"><b>Haldi</b><em>Nobody leaves without turning yellow</em><span>6:30 pm, HK Clarks Inn</span></a></div></li>
+    <li><div class="day"><i>3</i><b lang="pa">ਤਿੰਨ</b><span>Wed<br>10 March</span></div><div><a href="#wedding"><b>Shaadi</b><em>The baraat dances in. So do you.</em><span>7:00 pm, HK Clarks Inn</span><span>to Ameera Farms, 7:30 pm</span></a></div></li>
   </ol><p class="tf"><span>Amritsar</span><i class="bars" aria-hidden="true"></i><span>Valid for dancing</span></p></div></section>
 
 <section id="chutti"><h2>Apply your leaves, pack your bags <em>and come to enjoy!</em></h2>
@@ -629,8 +629,8 @@ function paint() {
 /* Akanksha closes up to Akash, then opens again with his letters lit */
 const naam = $('#naam'), letters = $$('.word span'), arth = $$('.arth p'); let wide = [];
 const measure = () => { letters.forEach(l => l.style.width = ''); wide = letters.map(l => l.getBoundingClientRect().width); };
-function spell() { const vh = innerHeight, r = naam.getBoundingClientRect(); if (r.bottom < 0 || r.top > vh) return; const p = still ? 1 : clamp(-r.top / (r.height - vh)), shut = ease(clamp((p - .12) / .28)) * (1 - ease(clamp((p - .66) / .26)));
-  letters.forEach((l, i) => { if (!l.className) { l.style.width = wide[i] * (1 - shut) + 'px'; l.style.opacity = 1 - clamp(shut * 1.5); } });  if (!still) { arth[0].style.opacity = clamp((shut - .55) / .35); arth[1].style.opacity = 1 - clamp(shut / .45); } }
+function spell() { const vh = innerHeight, r = naam.getBoundingClientRect(); if (r.bottom < 0 || r.top > vh) return; const p = still ? 1 : clamp(-r.top / (r.height - vh)), shut = ease(clamp((p - .12) / .28)) * (1 - ease(clamp((p - .58) / .2)));
+  letters.forEach((l, i) => { if (!l.className) { l.style.width = wide[i] * (1 - shut) + 'px'; l.style.opacity = 1 - clamp(shut * 1.5); } });  if (!still) { arth[0].style.opacity = clamp((shut - .55) / .35); const open = 1 - clamp(shut / .45); arth[1].style.opacity = p < .5 ? open : 0; arth[2].style.opacity = p < .5 ? 0 : open; } }
 measure(); document.fonts.ready.then(() => { measure(); spell(); }); addEventListener('resize', () => { measure(); spell(); });
 const ask = () => { if (!raf) raf = requestAnimationFrame(paint); };
 addEventListener('scroll', ask, { passive: true }); addEventListener('resize', ask); paint();
@@ -663,8 +663,8 @@ const clock = setInterval(count, 1000); count();
 
 /* the top bar takes the colour of the function it is passing over */
 {
-  const bar = document.getElementById('top'), COL = { ring: '#f8c9cb', mehendi: '#d3e3bc', haldi: '#ffdb7c', wedding: '#7a1428', doli: '#1a1440' };
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { bar.style.backgroundColor = COL[e.target.id] || ''; bar.classList.toggle('raat', e.target.id === 'wedding' || e.target.id === 'doli'); } }), { rootMargin: '-5% 0px -94% 0px' });
+  const bar = document.getElementById('top'), COL = { naam: '#5c0c1e', chutti: '#f8cf70', end: '#6d1226', ring: '#f8c9cb', mehendi: '#d3e3bc', haldi: '#ffdb7c', wedding: '#7a1428', doli: '#1a1440' };
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { bar.style.backgroundColor = COL[e.target.id] || ''; bar.classList.toggle('raat', ['naam', 'sangeet', 'wedding', 'doli', 'end'].includes(e.target.id)); } }), { rootMargin: '-5% 0px -94% 0px' });
   document.querySelectorAll('section').forEach(s => io.observe(s));
 }
 
