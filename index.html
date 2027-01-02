@@ -167,6 +167,11 @@ section{position:relative}
 #days li a{padding:14px 14px 14px 18px}#days li a b{font-size:21px}#days li a em{font-size:17.500px}#days li a span{font-size:16px}#days .kahan{display:block;font-size:16px}#days .kahan::first-letter{text-transform:uppercase}}
 
 /* Akash, inside Akanksha */
+/* the days heading turns over between English and Hindi */
+#days h2.palat,#days p.sub.palat{display:grid;text-align:center;justify-items:center;align-items:center;perspective:700px}.palat>span{grid-area:1/1;backface-visibility:hidden;transition:transform .45s cubic-bezier(.4,0,.6,1),opacity .3s}
+.palat>[lang=hi],#days.hindi .palat>[lang=en]{opacity:0;transform:rotateX(90deg)}#days.hindi .palat>[lang=hi]{opacity:1;transform:none}
+#days:not(.hindi) .palat>[lang=en],#days.hindi .palat>[lang=hi]{transition-delay:.38s}#days .palat>[lang=hi]{font-family:var(--deva);font-style:normal;line-height:1.25}#days h2.palat>[lang=hi] em{font:inherit;font-size:1.28em;line-height:1.15;color:var(--wine)}
+@media(prefers-reduced-motion:reduce){.palat>span{transition:none}}
 /* party poppers when her full name is back */
 .kagaz{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .popper{--r:32deg;position:absolute;bottom:13%;width:clamp(50px,13vw,84px);opacity:0;transform:translate(var(--x),60px) rotate(var(--r)) scale(.5);transform-origin:50% 100%;transition:transform .35s cubic-bezier(.3,1.7,.5,1),opacity .2s;pointer-events:none}
@@ -389,11 +394,11 @@ html{scroll-padding-top:calc(74px + var(--bar))}#frame i:nth-child(1){top:var(--
 
 <section class="ev" id="mehendi" style="--c:#22513a"><div class="win"><img loading="lazy" src="window.webp" alt=""><div class="in">
     <img loading="lazy" class="bg" src="w-green.webp" alt=""><img loading="lazy" class="fl" src="leaves.webp" alt="" style="width:62%;left:-20%;top:-7%;transform:rotate(150deg)"><img loading="lazy" class="fl" src="leaves.webp" alt="" style="width:62%;right:-20%;top:-7%;transform:scaleX(-1) rotate(150deg)"><img loading="lazy" class="art" src="mehendi-cone.webp" style="width:112%" alt="Illustration of Akash seated on a rug with his palm held out while a woman applies mehendi from a cone, and two more women doing the same behind them"></div></div>
-  <div class="txt"><p class="hi" lang="hi">॥ मेहंदी ॥</p><h2>Mehendi</h2><p class="when">Tuesday, 9 March 2027</p><p class="time">11:30 am onwards</p><i class="dia"></i><p class="ven">HK Clarks Inn</p><p class="adr">District Shopping Complex, <span style="white-space:nowrap">SU-14,</span> <span style="white-space:nowrap">B-Block,</span> Ranjit Avenue, Amritsar, Punjab 143001</p><div class="go"></div></div></section>
+  <div class="txt"><p class="hi" lang="hi">॥ मेहंदी ॥</p><h2>Mehendi</h2><p class="when">Tuesday, 9 March 2027</p><p class="time">11:30 am onwards</p><i class="dia"></i><p class="ven">HK Clarks Inn</p><p class="adr">District Shopping Complex, <span style="white-space:nowrap">SU-14,</span> <span style="white-space:nowrap">B-Block,</span> Ranjit Avenue, Amritsar</p><div class="go"></div></div></section>
 
 <section class="ev" id="haldi" style="--c:#7c3c04"><div class="win"><img loading="lazy" src="window.webp" alt=""><div class="in">
     <img loading="lazy" class="bg" src="w-haldi.webp" alt=""><svg class="fl" id="mala" viewBox="0 0 300 130" style="left:0;top:0;width:100%"></svg><img loading="lazy" class="art" src="haldi.webp" style="width:112%" alt="Illustration of Akash seated while the men and women of his family put haldi on him"></div></div>
-  <div class="txt"><p class="hi" lang="hi">॥ हल्दी ॥</p><h2>Haldi</h2><p class="when">Tuesday, 9 March 2027</p><p class="time">6:30 pm onwards</p><i class="dia"></i><p class="ven">HK Clarks Inn</p><p class="adr">District Shopping Complex, <span style="white-space:nowrap">SU-14,</span> <span style="white-space:nowrap">B-Block,</span> Ranjit Avenue, Amritsar, Punjab 143001</p><div class="go"></div></div></section>
+  <div class="txt"><p class="hi" lang="hi">॥ हल्दी ॥</p><h2>Haldi</h2><p class="when">Tuesday, 9 March 2027</p><p class="time">6:30 pm onwards</p><i class="dia"></i><p class="ven">HK Clarks Inn</p><p class="adr">District Shopping Complex, <span style="white-space:nowrap">SU-14,</span> <span style="white-space:nowrap">B-Block,</span> Ranjit Avenue, Amritsar</p><div class="go"></div></div></section>
 
 <section class="ev" id="wedding" style="--c:#f6cc70"><div class="win"><img loading="lazy" src="window.webp" alt=""><div class="in">
     <img loading="lazy" class="bg" src="w-dusk.webp" alt=""><svg class="fl" id="stars" viewBox="0 0 300 200" style="left:0;top:0;width:100%"></svg><img loading="lazy" class="art" src="pavilion.webp" style="width:158%" alt=""><img loading="lazy" class="art" src="couple.webp" style="width:66%;bottom:0" alt="Caricature of Akash in a white sherwani and Akanksha in a red lehenga, hand in hand under a flower-draped pavilion"></div></div>
@@ -418,7 +423,7 @@ html{scroll-padding-top:calc(74px + var(--bar))}#frame i:nth-child(1){top:var(--
   <div class="says"><p class="hi" lang="hi">॥ विदाई ॥</p><h2>Taron ki chhaon mein</h2><p class="soon">Vidaai, early morning on 11 March</p></div>
 </div></section>
 
-<section id="days"><h2>Four days of <em>shaadi!</em></h2><p class="sub">And you have a seat on all of them.</p>
+<section id="days"><h2 class="palat"><span lang="en">Four days of <em>shaadi!</em></span><span lang="hi" aria-hidden="true">चार दिन की <em>शादी!</em></span></h2><p class="sub palat"><span lang="en">And you have a seat on all of them.</span><span lang="hi" aria-hidden="true">और हर दिन आपकी सीट पक्की!</span></p>
   <div class="tkt"><p class="tt"><b>Baraat Express</b><span>Family ticket</span></p>
   <ol>
     <li><div class="day"><i>8</i><b>Mon</b><span>March</span></div><div><a href="#ring"><b>Tilak &amp; Engagement</b><span>6:30 pm</span><span class="kahan">Best Western</span></a></div></li>
@@ -728,6 +733,12 @@ const clock = setInterval(count, 1000); count();
   const move = () => { due = 0; const k = Math.max(0, Math.min(1, scrollY / long)), x = k * road; rath.style.transform = `translateX(${x.toFixed(1)}px)`; wheels.forEach((w, i) => w.style.transform = `rotate(${(x * (i ? 12 : 9)).toFixed(0)}deg)`); bar.classList.toggle('pahunche', k > .985); };
   addEventListener('scroll', () => { if (!due) due = requestAnimationFrame(move); if (calm) return; if (!idle) bar.classList.add('chal'); clearTimeout(idle); idle = setTimeout(() => { idle = 0; bar.classList.remove('chal'); }, 220); }, { passive: true });
   addEventListener('resize', size); new ResizeObserver(size).observe(document.body); size();
+}
+
+/* turn the days heading over, only while it can be seen */
+{
+  const days = document.getElementById('days'); let t = 0;
+  new IntersectionObserver(([e]) => { clearInterval(t); if (e.isIntersecting) t = setInterval(() => days.classList.toggle('hindi'), 3600); else days.classList.remove('hindi'); }).observe(days.querySelector('h2'));
 }
 
 /* guests who stop scrolling see the message again; it leaves as soon as they move on */
