@@ -172,11 +172,6 @@ section{position:relative}
 .palat>[lang=hi],#days.hindi .palat>[lang=en]{opacity:0;transform:rotateX(90deg)}#days.hindi .palat>[lang=hi]{opacity:1;transform:none}
 #days:not(.hindi) .palat>[lang=en],#days.hindi .palat>[lang=hi]{transition-delay:.38s}#days .palat>[lang=hi]{font-family:var(--deva);font-style:normal;line-height:1.25}#days h2.palat>[lang=hi] em{font:inherit;font-size:1.28em;line-height:1.15;color:var(--wine)}
 @media(prefers-reduced-motion:reduce){.palat>span{transition:none}}
-/* party poppers when her full name is back */
-.kagaz{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.popper{--r:32deg;position:absolute;bottom:13%;width:clamp(50px,13vw,84px);opacity:0;transform:translate(var(--x),60px) rotate(var(--r)) scale(.5);transform-origin:50% 100%;transition:transform .35s cubic-bezier(.3,1.7,.5,1),opacity .2s;pointer-events:none}
-.pl{left:max(26px,5vw);--x:-60px}.pr{right:max(26px,5vw);--r:-32deg;--x:60px}.phat .popper{opacity:1;transform:rotate(var(--r))}
-@media(max-height:680px) and (max-width:500px){.popper{width:28px;bottom:14%}.pl{left:26px}.pr{right:26px}}@media(prefers-reduced-motion:reduce){.kagaz,.popper{display:none}}
 #naam{height:230svh;color:#ffe9cf;background:#5c0c1e}
 .naam::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 46%,#8a1a33,#5c0c1e 62%,#3f0614);z-index:-2}
 .naam::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.2;background:var(--jaali) 50% 50%/72px 72px;mask-image:radial-gradient(ellipse at 50% 46%,#0000 30%,#000 85%);-webkit-mask-image:radial-gradient(ellipse at 50% 46%,#0000 30%,#000 85%)}
@@ -287,10 +282,10 @@ section{position:relative}
 #who{width:100%;height:50px;border:1px solid var(--line);border-radius:5px;background:#fff;font:500 20px 'EB Garamond',serif;color:var(--ink);text-align:center;margin-bottom:22px}#who::placeholder{color:#8d6a66;font-style:italic}
 .seal{border:3px double #17663a;border-width:5px;border-radius:8px;color:#17663a;padding:9px 20px 10px;rotate:-2.500deg;margin:2px 0 26px;max-width:100%}.seal b{display:block;font:400 33px/1.1 var(--script);overflow-wrap:anywhere}.seal span{font:400 19px/1.25 var(--caps);letter-spacing:.03em}.seal.no{color:var(--wine);border-color:var(--wine)}
 #reply fieldset{border:0;margin:0 0 24px;padding:0}.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:9px}
-#which[hidden]{display:none}.chips input{position:absolute;opacity:0;width:1px;height:1px}.chips span{display:block;font:400 17px/42px var(--caps);padding:0 17px;border:1px solid var(--line);border-radius:22px;cursor:pointer}.chips input:checked+span{background:var(--wine);border-color:var(--wine);color:#fff3dc}.chips input:focus-visible+span{outline:2px solid var(--wine);outline-offset:3px}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}.chips span{display:block;font:400 17px/42px var(--caps);padding:0 17px;border:1px solid var(--line);border-radius:22px;cursor:pointer}.chips input:checked+span{background:var(--wine);border-color:var(--wine);color:#fff3dc}.chips input:focus-visible+span{outline:2px solid var(--wine);outline-offset:3px}
 #sayit{text-wrap:balance}#people{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:10px}
 #people li{border:1px solid #b3764f88;border-radius:5px;background:#fff;padding:14px 8px 6px;display:flex;flex-direction:column}
-#people b{display:block;font:400 19px/1.2 var(--caps);flex:1;margin-bottom:10px}
+#people b{display:block;font:400 19px/1.2 var(--caps);min-height:2.4em;margin-bottom:10px}
 #people .wa{display:block;margin:0;padding:0 6px;border:0;border-radius:22px;background:#17663a;color:#fff;font:400 16px/44px var(--caps);text-decoration:none}#people .wa:hover{background:#0f5430}
 #people .tel{font-size:17px;line-height:44px;text-decoration-color:var(--line);font-variant-numeric:lining-nums;white-space:nowrap}
 .fam{font:italic 400 21px/1.3 'EB Garamond',serif;margin-top:34px;color:#f6cf86}
@@ -377,7 +372,6 @@ html{scroll-padding-top:calc(74px + var(--bar))}#frame i:nth-child(1){top:var(--
   <h2 class="script">Akash ki Akanksha</h2>
   <div class="word" role="img" aria-label="Akanksha, with the letters of Akash picked out inside it"><span class="me">A</span><span class="me">K</span><span class="me">A</span><span>N</span><span>K</span><span class="me">S</span><span class="me">H</span><span>A</span></div>
   <p class="tagl">#AkashKiAkanksha</p>
-  <canvas class="kagaz" aria-hidden="true"></canvas><svg class="popper pl" viewBox="0 0 70 100" aria-hidden="true"><path d="M35 98 8 22h54z" fill="#f6cf86"/><path d="M14 39h42l-6 17H20zM26 73h18l-5 14h-8z" fill="#c2305a"/><ellipse cx="35" cy="22" rx="27" ry="9" fill="#fff0cf"/><ellipse cx="35" cy="22" rx="20" ry="5.500" fill="#8a1a33"/></svg><svg class="popper pr" viewBox="0 0 70 100" aria-hidden="true"><path d="M35 98 8 22h54z" fill="#f6cf86"/><path d="M14 39h42l-6 17H20zM26 73h18l-5 14h-8z" fill="#c2305a"/><ellipse cx="35" cy="22" rx="27" ry="9" fill="#fff0cf"/><ellipse cx="35" cy="22" rx="20" ry="5.500" fill="#8a1a33"/></svg>
 </div></section>
 
 <section id="invite"><div class="card"><svg id="arch" viewBox="0 0 600 900" preserveAspectRatio="none" aria-hidden="true"></svg>
@@ -390,21 +384,21 @@ html{scroll-padding-top:calc(74px + var(--bar))}#frame i:nth-child(1){top:var(--
 
 <section class="ev" id="ring" style="--c:#8a2340"><div class="ruk"><div class="win"><img loading="lazy" src="window.webp" alt=""><div class="in">
     <img loading="lazy" class="bg" src="w-rose.webp" alt=""><img loading="lazy" class="fl" src="blossom.webp" alt="" style="width:95%;left:-34%;top:-16%;transform:scaleX(-1)"><img loading="lazy" class="fl" src="blossom.webp" alt="" style="width:80%;right:-34%;top:-14%"><img loading="lazy" class="art r1" src="shagun.webp" style="width:112%" alt="Illustration of the Tilak: Akanksha's brother puts a tilak on Akash's forehead while her family offers him a laddoo, with mithai, dry fruits, a shagun envelope and a watch in front"><img loading="lazy" class="art r2" src="engagement.webp" style="width:103%" alt="Illustration of Akash in a navy sherwani on one knee, offering Akanksha, in a pink lehenga, a ring"></div></div></div>
-  <div class="txt"><p class="hi" lang="hi">॥ तिलक एवं सगाई ॥</p><h2>Tilak &amp; Engagement</h2><div class="rasm"><div class="ras" role="group" aria-label="Choose a ceremony"><button type="button" aria-pressed="true"><i>1</i>Tilak</button><button type="button" aria-pressed="false"><i>2</i>Engagement</button></div></div><p class="when">Monday, 8 March 2027</p><p class="time">6:30 pm onwards</p><i class="dia"></i><p class="ven">Best Western</p><p class="adr">45 District Shopping Complex, <span style="white-space:nowrap">B-Block,</span> Ranjit Avenue, Amritsar</p><div class="go"></div></div></section>
+  <div class="txt"><p class="hi" lang="hi">॥ तिलक एवं सगाई ॥</p><h2>Tilak &amp; Engagement</h2><div class="rasm"><div class="ras" role="group" aria-label="Choose a ceremony"><button type="button" aria-pressed="true"><i>1</i>Tilak</button><button type="button" aria-pressed="false"><i>2</i>Engagement</button></div></div><p class="when">Monday, 8 March 2027</p><p class="time">6:30 pm onwards</p><i class="dia"></i><p class="ven">Best Western</p><p class="adr"><span style="white-space:nowrap">B-Block,</span> Ranjit Avenue, Amritsar</p><div class="go"></div></div></section>
 
 <section class="ev" id="mehendi" style="--c:#22513a"><div class="win"><img loading="lazy" src="window.webp" alt=""><div class="in">
     <img loading="lazy" class="bg" src="w-green.webp" alt=""><img loading="lazy" class="fl" src="leaves.webp" alt="" style="width:62%;left:-20%;top:-7%;transform:rotate(150deg)"><img loading="lazy" class="fl" src="leaves.webp" alt="" style="width:62%;right:-20%;top:-7%;transform:scaleX(-1) rotate(150deg)"><img loading="lazy" class="art" src="mehendi-cone.webp" style="width:112%" alt="Illustration of Akash seated on a rug with his palm held out while a woman applies mehendi from a cone, and two more women doing the same behind them"></div></div>
-  <div class="txt"><p class="hi" lang="hi">॥ मेहंदी ॥</p><h2>Mehendi</h2><p class="when">Tuesday, 9 March 2027</p><p class="time">11:30 am onwards</p><i class="dia"></i><p class="ven">HK Clarks Inn</p><p class="adr">District Shopping Complex, <span style="white-space:nowrap">SU-14,</span> <span style="white-space:nowrap">B-Block,</span> Ranjit Avenue, Amritsar</p><div class="go"></div></div></section>
+  <div class="txt"><p class="hi" lang="hi">॥ मेहंदी ॥</p><h2>Mehendi</h2><p class="when">Tuesday, 9 March 2027</p><p class="time">11:30 am onwards</p><i class="dia"></i><p class="ven">HK Clarks Inn</p><p class="adr"><span style="white-space:nowrap">B-Block,</span> Ranjit Avenue, Amritsar</p><div class="go"></div></div></section>
 
 <section class="ev" id="haldi" style="--c:#7c3c04"><div class="win"><img loading="lazy" src="window.webp" alt=""><div class="in">
     <img loading="lazy" class="bg" src="w-haldi.webp" alt=""><svg class="fl" id="mala" viewBox="0 0 300 130" style="left:0;top:0;width:100%"></svg><img loading="lazy" class="art" src="haldi.webp" style="width:112%" alt="Illustration of Akash seated while the men and women of his family put haldi on him"></div></div>
-  <div class="txt"><p class="hi" lang="hi">॥ हल्दी ॥</p><h2>Haldi</h2><p class="when">Tuesday, 9 March 2027</p><p class="time">6:30 pm onwards</p><i class="dia"></i><p class="ven">HK Clarks Inn</p><p class="adr">District Shopping Complex, <span style="white-space:nowrap">SU-14,</span> <span style="white-space:nowrap">B-Block,</span> Ranjit Avenue, Amritsar</p><div class="go"></div></div></section>
+  <div class="txt"><p class="hi" lang="hi">॥ हल्दी ॥</p><h2>Haldi</h2><p class="when">Tuesday, 9 March 2027</p><p class="time">6:30 pm onwards</p><i class="dia"></i><p class="ven">HK Clarks Inn</p><p class="adr"><span style="white-space:nowrap">B-Block,</span> Ranjit Avenue, Amritsar</p><div class="go"></div></div></section>
 
 <section class="ev" id="wedding" style="--c:#f6cc70"><div class="win"><img loading="lazy" src="window.webp" alt=""><div class="in">
     <img loading="lazy" class="bg" src="w-dusk.webp" alt=""><svg class="fl" id="stars" viewBox="0 0 300 200" style="left:0;top:0;width:100%"></svg><img loading="lazy" class="art" src="pavilion.webp" style="width:158%" alt=""><img loading="lazy" class="art" src="couple.webp" style="width:66%;bottom:0" alt="Caricature of Akash in a white sherwani and Akanksha in a red lehenga, hand in hand under a flower-draped pavilion"></div></div>
   <div class="txt"><p class="hi" lang="hi">॥ शुभ विवाह ॥</p><h2>Wedding</h2><p class="bhav">The baraat dances in. So do you.</p><p class="when">Wednesday, 10 March 2027</p>
-    <ol class="eve"><li><span>Baraat leaves<br>HK&nbsp;Clarks&nbsp;Inn</span><b>7:00 pm</b></li><li><span>Reception of Baraat<br>at Ameera&nbsp;Farms</span><b>7:30 pm</b></li></ol>
-    <i class="dia"></i><p class="ven">Ameera Farms</p><p class="adr">Raja Sansi Road, Kamboj, Amritsar</p><div class="go"></div></div></section>
+    <ol class="eve"><li><span>Baraat leaves<br>HK&nbsp;Clarks&nbsp;Inn</span><b>7:00 pm</b></li><li><span>Reception of Baraat<br>at Ameera&nbsp;Farms</span><b>8:00 pm</b></li></ol>
+    <i class="dia"></i><p class="ven">Ameera Farms</p><p class="adr">Airport Road, Amritsar</p><div class="go"></div></div></section>
 
 <section id="doli"><div class="night">
   <div class="dawn"></div><div class="milky"></div><svg class="sky" aria-hidden="true"></svg><svg class="tw1" aria-hidden="true"></svg><svg class="tw2" aria-hidden="true"></svg><div class="moon"></div><div class="cloud c1"></div><div class="cloud c2"></div>
@@ -423,13 +417,12 @@ html{scroll-padding-top:calc(74px + var(--bar))}#frame i:nth-child(1){top:var(--
   <div class="says"><p class="hi" lang="hi">॥ विदाई ॥</p><h2>Taron ki chhaon mein</h2><p class="soon">Vidaai, early morning on 11 March</p></div>
 </div></section>
 
-<section id="days"><h2 class="palat"><span lang="en">Four days of <em>shaadi!</em></span><span lang="hi" aria-hidden="true">चार दिन की <em>शादी!</em></span></h2><p class="sub palat"><span lang="en">And you have a seat on all of them.</span><span lang="hi" aria-hidden="true">और हर दिन आपकी सीट पक्की!</span></p>
+<section id="days"><h2 class="palat"><span lang="en">Three days of <em>shaadi!</em></span><span lang="hi" aria-hidden="true">तीन दिन की <em>शादी!</em></span></h2><p class="sub palat"><span lang="en">And you have a seat on all of them.</span><span lang="hi" aria-hidden="true">और हर दिन आपकी सीट पक्की!</span></p>
   <div class="tkt"><p class="tt"><b>Baraat Express</b><span>Family ticket</span></p>
   <ol>
     <li><div class="day"><i>8</i><b>Mon</b><span>March</span></div><div><a href="#ring"><b>Tilak &amp; Engagement</b><span>6:30 pm</span><span class="kahan">Best Western</span></a></div></li>
     <li><div class="day"><i>9</i><b>Tue</b><span>March</span></div><div><a href="#mehendi"><b>Mehendi</b><span>11:30 am</span><span class="kahan">HK Clarks Inn</span></a><a href="#haldi"><b>Haldi</b><span>6:30 pm</span><span class="kahan">HK Clarks Inn</span></a></div></li>
-    <li><div class="day"><i>10</i><b>Wed</b><span>March</span></div><div><a href="#wedding"><b>Shaadi</b><span>7:00 pm</span><span class="kahan">HK Clarks Inn</span><span class="kahan">to Ameera Farms, 7:30 pm</span></a></div></li>
-    <li><div class="day"><i>11</i><b>Thu</b><span>March</span></div><div><a href="#doli"><b>Vidaai</b><span>Early morning</span></a></div></li>
+    <li><div class="day"><i>10</i><b>Wed</b><span>March</span></div><div><a href="#wedding"><b>Shaadi</b><span>7:00 pm</span><span class="kahan">HK Clarks Inn</span><span class="kahan">to Ameera Farms, 8:00 pm</span></a></div></li>
   </ol><p class="tf"><span>Amritsar</span><i class="bars" aria-hidden="true"></i><span>Valid for dancing</span></p></div></section>
 
 <section id="chutti"><h2>Apply your leaves, pack your bags <em>and come to enjoy!</em></h2>
@@ -452,7 +445,6 @@ html{scroll-padding-top:calc(74px + var(--bar))}#frame i:nth-child(1){top:var(--
   <form id="reply"><h3 id="rsvp">RSVP</h3>
     <label for="who">Name of your family</label><input id="who" autocomplete="family-name" placeholder="The Sharma family">
     <fieldset><legend>Your answer</legend><div class="chips ans"><label><input type="radio" name="ans" value="yes" checked><span>We accept the invite</span></label><label><input type="radio" name="ans" value="no"><span>We can’t make it</span></label></div></fieldset>
-    <fieldset id="which"><legend>We will join</legend><div class="chips days"></div></fieldset>
     <div class="seal" aria-live="polite"><b></b><span></span></div>
     <p class="lb" id="sayit" aria-live="polite"></p><ul id="people"></ul></form>
   <div class="yaad"><b>#AkashKiAkanksha</b><p>Post your photos with our hashtag, so we can find every one of them.</p><button type="button" aria-live="polite">Copy hashtag</button></div>
@@ -470,9 +462,9 @@ const EVENTS = {
   ring: ['Tilak & Engagement Ceremony - Akash & Akanksha', '20270308T183000/20270308T223000', 'Best Western, 45 District Shopping Complex, B-Block, Ranjit Avenue, Amritsar, Punjab 143001'],
   mehendi: ['Akash - Mehendi', '20270309T113000/20270309T153000', HK],
   haldi: ['Akash ki Haldi', '20270309T183000/20270309T213000', HK],
-  wedding: ['Wedding: Akash weds Akanksha', '20270310T190000/20270310T235900', 'Ameera Farms, Raja Sansi Road, Kamboj, Amritsar, Kanboh, Punjab 143101', 'The baraat leaves HK Clarks Inn at 7:00 pm and reaches Ameera Farms at 7:30 pm.']
+  wedding: ['Wedding: Akash weds Akanksha', '20270310T190000/20270310T235900', 'Ameera Farms, Raja Sansi Road, Kamboj, Amritsar, Kanboh, Punjab 143101', 'The baraat leaves HK Clarks Inn at 7:00 pm and reaches Ameera Farms at 8:00 pm.']
 };
-const PEOPLE = [['Ashok Upadhyay', '9817734064'], ['Rakesh Upadhyay', '9931974664'], ['Shruti', '7462036499'], ['Akash', '9871740830']];
+const PEOPLE = [['Ashok Upadhyay', '9817734064'], ['Rakesh Upadhyay', '9931974664'], ['Shruti', '7462036499'], ['Akash / Aditya', '9871740830', '8937919169']];
 const FIRST = new Date('2027-03-08T18:30:00+05:30');
 
 for (const k in EVENTS) {
@@ -480,14 +472,12 @@ for (const k in EVENTS) {
   sec.querySelector('.go').innerHTML = `<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${q(place)}">View location</a><a target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=${q(name)}&dates=${dates}&ctz=Asia/Kolkata&location=${q(place)}${note ? `&details=${q(note)}` : ''}">Add to calendar</a>`;
   sec.querySelector('.in').insertAdjacentHTML('beforeend', `<div class="leaf a"><img loading="lazy" src="shutter-${k}.webp" alt=""></div><div class="leaf b"><img loading="lazy" src="shutter-${k}.webp" alt=""></div>`);
 }
-const DAYS = ['Tilak & Engagement', 'Mehendi', 'Haldi', 'Shaadi'];
-$('.days').innerHTML = DAYS.map(e => `<label><input type="checkbox" value="${e.replace('&', '&amp;')}" checked><span>${e.replace('&', '&amp;')}</span></label>`).join('');
-$('#people').innerHTML = PEOPLE.map(([n, t]) => `<li><b>${n}</b><a class="wa" target="_blank" rel="noopener" aria-label="Message ${n} on WhatsApp">WhatsApp</a><a class="tel" href="tel:+91${t}" aria-label="Call ${n}">${t.slice(0, 5)} ${t.slice(5)}</a></li>`).join('');
+$('#people').innerHTML = PEOPLE.map(([n, ...tel]) => `<li><b>${n}</b><a class="wa" target="_blank" rel="noopener" aria-label="Message ${n.split(' / ')[0]} on WhatsApp">WhatsApp</a>${tel.map((t, i) => `<a class="tel" href="tel:+91${t}" aria-label="Call ${tel[1] ? n.split(' / ')[i] : n}">${t.slice(0, 5)} ${t.slice(5)}</a>`).join('')}</li>`).join('');
 function reply() {
-  const yes = $('.ans input:checked').value === 'yes', days = $$('.days input:checked').map(i => i.value), name = $('#who').value.trim();
-  $('#which').hidden = !yes; $('.seal').classList.toggle('no', !yes); $('.seal b').textContent = name || 'Your family'; $('.seal span').textContent = yes ? 'Invitation accepted' : 'Sending blessings';
+  const yes = $('.ans input:checked').value === 'yes', name = $('#who').value.trim();
+  $('.seal').classList.toggle('no', !yes); $('.seal b').textContent = name || 'Your family'; $('.seal span').textContent = yes ? 'Invitation accepted' : 'Sending blessings';
   $('#sayit').textContent = yes ? 'For any queries, please reach out' : 'Send your blessings to';
-  const text = (yes ? `Namaste! Invitation accepted, with joy.\nFamily: ${name}\nWe will join: ${days.length === DAYS.length || !days.length ? 'all the celebrations' : days.join(', ')}\nSee you in Amritsar!` : `Namaste!\nFamily: ${name}\nWe can\u2019t make it to Akash & Akanksha's wedding, but our blessings are with you both.`);
+  const text = (yes ? `Namaste! Invitation accepted, with joy.\nFamily: ${name}\nSee you in Amritsar!` : `Namaste!\nFamily: ${name}\nWe can\u2019t make it to Akash & Akanksha's wedding, but our blessings are with you both.`);
   $$('#people .wa').forEach((a, i) => a.href = `https://wa.me/91${PEOPLE[i][1]}?text=${q(text)}`);
 }
 $('.bhejo').href = 'mailto:?subject=' + q('Very urgent leave') + '&body=' + q("Respected Boss,\r\n\r\nI need leave from 8 to 11 March. Akash is getting married in Amritsar, and the baraat cannot dance without me.\r\n\r\nI will come back happy, and two kilos heavier.\r\n\r\nYours, already packing");
@@ -632,37 +622,8 @@ function paint() {
 /* Akanksha closes up to Akash, then opens again with his letters lit */
 const naam = $('#naam'), letters = $$('.word span'); let wide = [];
 const measure = () => { letters.forEach(l => l.style.width = ''); wide = letters.map(l => l.getBoundingClientRect().width); };
-/* confetti: fires once when her full name is back, and again only after scrolling back up */
-const kagaz = $('.kagaz'), kg = kagaz.getContext('2d'); let fired = false, bits = [], last = 0;
-function patakha(p) {
-  if (p < .6) { fired = false; $('.naam').classList.remove('phat'); return; }
-  if (fired || p < .74) return;
-  fired = true; $('.naam').classList.add('phat'); setTimeout(phodo, 180);
-}
-function phodo() {
-  const W = kagaz.clientWidth, H = kagaz.clientHeight, d = Math.min(devicePixelRatio || 1, 2), R = (a, b) => a + Math.random() * (b - a), going = bits.length;
-  kagaz.width = W * d; kagaz.height = H * d; kg.setTransform(d, 0, 0, d, 0, 0);
-  const rang = ['#ffdf9a', '#f0a63a', '#ff7fa5', '#fff3dc', '#4fc3b0', '#e8475f'], n = W < 700 ? 42 : 75, z = W < 700 ? 1 : 1.5;
-  $$('.popper').forEach((el, side) => {
-    const s = side ? -1 : 1, x = side ? W - el.parentNode.clientWidth * .2 : W * .2;
-    for (let i = 0; i < n; i++) bits.push({ x, y: H * .76, vx: s * R(-.15, 1.25) * W, vy: -R(.75, 2) * H, w: R(5, 9) * z, h: R(8, 15) * z, a: R(0, 6.3), s: R(-9, 9), f: R(0, 6.3), c: rang[i % rang.length], gol: i % 4 === 0, t: 0, life: R(2.6, 4) });
-  });
-  if (!going) { last = performance.now(); requestAnimationFrame(udao); }
-}
-function udao(now) {
-  const dt = Math.min((now - last) / 1000, .04), W = kagaz.clientWidth, H = kagaz.clientHeight, k = Math.exp(-2.1 * dt); last = now;
-  kg.clearRect(0, 0, W, H);
-  bits = bits.filter(b => (b.t += dt) < b.life && b.y < H + 20);
-  for (const b of bits) {
-    b.vx *= k; b.vy = b.vy * k + .85 * H * dt; b.x += (b.vx + Math.sin(b.t * 4 + b.f) * 26) * dt; b.y += b.vy * dt; b.a += b.s * dt;
-    kg.save(); kg.globalAlpha = Math.min(1, (b.life - b.t) / .7); kg.translate(b.x, b.y); kg.rotate(b.a); kg.fillStyle = b.c;
-    if (b.gol) { kg.beginPath(); kg.arc(0, 0, b.w / 2, 0, 6.3); kg.fill(); } else { kg.scale(1, Math.cos(b.t * 7 + b.f)); kg.fillRect(-b.w / 2, -b.h / 2, b.w, b.h); }
-    kg.restore();
-  }
-  if (bits.length) requestAnimationFrame(udao); else kg.clearRect(0, 0, W, H);
-}
 function spell() { const vh = innerHeight, r = naam.getBoundingClientRect(); if (r.bottom < 0 || r.top > vh) return; const p = still ? 1 : clamp(-r.top / (r.height - vh)), shut = ease(clamp((p - .12) / .28)) * (1 - ease(clamp((p - .58) / .2)));
-  letters.forEach((l, i) => { if (!l.className) { l.style.width = wide[i] * (1 - shut) + 'px'; l.style.opacity = 1 - clamp(shut * 1.5); } }); if (!still) patakha(p); }
+  letters.forEach((l, i) => { if (!l.className) { l.style.width = wide[i] * (1 - shut) + 'px'; l.style.opacity = 1 - clamp(shut * 1.5); } }); }
 measure(); document.fonts.ready.then(() => { measure(); spell(); }); document.fonts.addEventListener('loadingdone', () => { measure(); spell(); }); addEventListener('resize', () => { measure(); spell(); });
 const ask = () => { if (!raf) raf = requestAnimationFrame(paint); };
 addEventListener('scroll', ask, { passive: true }); addEventListener('resize', ask); paint();
